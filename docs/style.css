@@ -229,6 +229,13 @@ summary {
 }
 .footer-nav a:hover { color: var(--primary-dark); text-decoration: underline; }
 
+/* Ähnliche Typen */
+ul.aehnlich { list-style: none; margin: 12px 0 0; padding: 0; }
+ul.aehnlich li { margin: 9px 0; }
+ul.aehnlich a { color: var(--primary); text-decoration: none; font-weight: 600; }
+ul.aehnlich a:hover { color: var(--primary-dark); text-decoration: underline; }
+ul.aehnlich .beziehung { color: var(--muted); margin-left: 10px; }
+
 /* Übersicht */
 .gruppe { margin: 26px 0 8px; font-size: 1.05rem; color: var(--primary); font-weight: 700; }
 .typliste {
