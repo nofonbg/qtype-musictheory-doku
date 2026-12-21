@@ -1,0 +1,1448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<!-- question: 21054  -->
+  <question type="musictheory">
+    <name>
+      <text>Akkord aufschreiben (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> chordquality-write-random &ndash; zuf&auml;llige Akkorde mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Alt; Qualit&auml;ten dur/&uuml;berm&auml;&szlig;ig; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>clef=treble root=Eb quality=major</code> und <code>clef=alto root=C quality=augmented</code>; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Schreibe den Akkord des Beispiels dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-chordquality-write-random</idnumber>
+    <musictheory_musicqtype>chordquality-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_chordqualitywrite_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><chordquality-write-random><clef-random><clef>treble</clef><clef>alto</clef></clef-random><chordquality-random><chordquality>major</chordquality><chordquality>augmented</chordquality></chordquality-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=treble root=Eb quality=major</example><example>clef=alto root=C quality=augmented</example></examples></chordquality-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21053  -->
+  <question type="musictheory">
+    <name>
+      <text>Akkord aufschreiben: F vermindert</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> chordquality-write &ndash; festes Notieren eines Akkords.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; Grundton F; Qualit&auml;t vermindert; Klaviatur optional (Sch&uuml;lerwahl); Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Schreibe den verminderten Dreiklang &uuml;ber F auf dem Bassschl&uuml;ssel.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-chordquality-write</idnumber>
+    <musictheory_musicqtype>chordquality-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_chordqualitywrite_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><chordquality-write><clef>bass</clef><chordroot><letter>F</letter><accidental>n</accidental></chordroot><chordquality>diminished</chordquality></chordquality-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>1</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21055  -->
+  <question type="musictheory">
+    <name>
+      <text>Akkord bestimmen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> chordquality-identify &ndash; festes Bestimmen eines Akkords.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; Grundton G; Qualit&auml;t vermindert; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme Grundton und Qualit&auml;t des angezeigten Akkords.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-chordquality-identify</idnumber>
+    <musictheory_musicqtype>chordquality-identify</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><chordquality-identify><clef>bass</clef><chordroot><letter>G</letter><accidental>n</accidental></chordroot><chordquality>diminished</chordquality></chordquality-identify></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21056  -->
+  <question type="musictheory">
+    <name>
+      <text>Akkord bestimmen (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> chordquality-identify-random &ndash; zuf&auml;llige Akkorde mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Bass; Qualit&auml;ten moll/vermindert; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>clef=treble root=A quality=minor</code> und <code>clef=bass root=D quality=diminished</code>; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme den Akkord des Beispiels dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-chordquality-identify-random</idnumber>
+    <musictheory_musicqtype>chordquality-identify-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><chordquality-identify-random><clef-random><clef>treble</clef><clef>bass</clef></clef-random><chordquality-random><chordquality>minor</chordquality><chordquality>diminished</chordquality></chordquality-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=treble root=A quality=minor</example><example>clef=bass root=D quality=diminished</example></examples></chordquality-identify-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21057  -->
+  <question type="musictheory">
+    <name>
+      <text>Akkord nach Gehör aufschreiben: F-Dur</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> chord-aural-write &ndash; Akkord nach Gehör aufschreiben (h&ouml;ren und notieren).</p><p><strong>Einstellungen:</strong> Tenorschl&uuml;ssel; Grundton F; Qualit&auml;t dur; Referenznote C4; Orgel; Tempo 84 BPM; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> H&ouml;re den Akkord und notiere den F-Dur-Dreiklang auf dem Tenorschl&uuml;ssel.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-chord-aural-write</idnumber>
+    <musictheory_musicqtype>chord-aural-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_chordqualitywrite_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><chordquality-write><clef>tenor</clef><chordroot><letter>F</letter><accidental>n</accidental></chordroot><chordquality>major</chordquality></chordquality-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference>C4</musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>84</musictheory_tempo>
+    <musictheory_instrument>organ</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21058  -->
+  <question type="musictheory">
+    <name>
+      <text>Akkord nach Gehör bestimmen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> chord-aural-identify &ndash; Akkord nach Gehör bestimmen (h&ouml;ren und benennen).</p><p><strong>Einstellungen:</strong> Diskantschl&uuml;ssel; Grundton A&#9837; (As); Qualit&auml;t dur; Cembalo; Tempo 96 BPM; Wiedergabelimit 3; Instrumentenwahl durch Sch&uuml;ler an; „Play my answer" aus; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> H&ouml;re den Akkord und bestimme Grundton und Qualit&auml;t.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-chord-aural-identify</idnumber>
+    <musictheory_musicqtype>chord-aural-identify</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><chordquality-identify><clef>treble</clef><chordroot><letter>A</letter><accidental>b</accidental></chordroot><chordquality>major</chordquality></chordquality-identify></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>3</musictheory_replaylimit>
+    <musictheory_tempo>96</musictheory_tempo>
+    <musictheory_instrument>harpsichord</musictheory_instrument>
+    <musictheory_playanswer>0</musictheory_playanswer>
+    <musictheory_studentinstrument>1</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21068  -->
+  <question type="musictheory">
+    <name>
+      <text>Akkordfolge aufschreiben (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> chordprogression-write-random &ndash; zuf&auml;llige Akkordfolgen mit kanonischen und ABC-Beispielen.</p><p><strong>Einstellungen:</strong> Altschl&uuml;ssel; 4/4-Takt; 2 Takte; Kompositions-Preset „intermediate" mit D-Dur, Dominanzkadenz, Umkehrungen an und Siebenzen aus; eigene Beispiele <code>C4+E4+G4:h,F4+A4+C5:h,G4+B4+D5:h,C4+E4+G4:h</code> und ABC <code>L:1/2 [CEG] [DFA] [EGB] [CEG]</code>; Metronom an; Gitarre; Tempo 92 BPM; Teilpunkte pro Ereignis.</p><p><strong>Aufgabe:</strong> H&ouml;re und notiere die Akkordfolge dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-chordprogression-write-random</idnumber>
+    <musictheory_musicqtype>chordprogression-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_chordprogression_creditbyevent</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><chordprogression-write-random><clef>alto</clef><timesig>4/4</timesig><measures>2</measures><compositionpreset>intermediate</compositionpreset><compositionkeymode>DnM</compositionkeymode><compositionrests>none</compositionrests><compositiondensity>medium</compositiondensity><compositioncontour>arch</compositioncontour><compositionvoices>2</compositionvoices><compositioncadence>dominant</compositioncadence><compositioninversions>1</compositioninversions><compositionsevenths>0</compositionsevenths><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>C4+E4+G4:h,F4+A4+C5:h,G4+B4+D5:h,C4+E4+G4:h</example><example>L:1/2 [CEG] [DFA] [EGB] [CEG]</example></examples></chordprogression-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>92</musictheory_tempo>
+    <musictheory_instrument>guitar</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>1</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21067  -->
+  <question type="musictheory">
+    <name>
+      <text>Akkordfolge aufschreiben: C–F–G</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> chordprogression-write &ndash; fester Akkordfolge-Diktat.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; 3/4-Takt; 1 Takt; Akkorde <code>C3+E3+G3:q, F3+A3+C4:q, G3+B3+D4:q</code>; Referenznote C3; Streicher; Tempo 88 BPM; Teilpunkte pro Ereignis.</p><p><strong>Aufgabe:</strong> H&ouml;re die Akkordfolge und notiere sie.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-chordprogression-write</idnumber>
+    <musictheory_musicqtype>chordprogression-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_chordprogression_creditbyevent</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><chordprogression-write><clef>bass</clef><timesig>3/4</timesig><measures>1</measures><chordprogression>C3+E3+G3:q,F3+A3+C4:q,G3+B3+D4:q</chordprogression></chordprogression-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference>C3</musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>88</musictheory_tempo>
+    <musictheory_instrument>strings</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21039  -->
+  <question type="musictheory">
+    <name>
+      <text>Auf der Klaviatur spielen: C4, E4, G4</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> keyboard-input &ndash; feste Klaviereingabe im Akkord-Modus.</p><p><strong>Einstellungen:</strong> Antwort-Modus Akkord (Reihenfolge egal); Antwort-T&ouml;ne C4, E4, G4; Register an; keine statische Note; Alles-oder-nichts-Bewertung; Klavier-Wiedergabe.</p><p><strong>Aufgabe:</strong> Spiele die T&ouml;ne C4, E4 und G4 auf der Klaviatur.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-keyboard-input</idnumber>
+    <musictheory_musicqtype>keyboard-input</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_keyboard_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><keyboard-input><includestaticnote>false</includestaticnote><considerregister>true</considerregister><note><letter>C</letter><accidental>n</accidental><register>4</register></note><keyboardmode>chord</keyboardmode><keyboardnotes>C4,E4,G4</keyboardnotes></keyboard-input></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21060  -->
+  <question type="musictheory">
+    <name>
+      <text>Harmonische Funktion aufschreiben (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> harmonicfunction-write-random &ndash; zuf&auml;llige harmonische Funktionen mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Bass; Modi Dur/Moll; Vorzeichenanzeige aus; Funktionstypen diatonische Dreikl&auml;nge und Sekund&auml;r-Dominanten-Siebenzen; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>clef=treble key=GnM hf=IV</code> und <code>clef=bass key=CnM hf=V7/V</code>; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Schreibe die gew&auml;hlte harmonische Funktion auf das Notensystem.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-harmonicfunction-write-random</idnumber>
+    <musictheory_musicqtype>harmonicfunction-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_harmonicfunctionwrite_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><harmonicfunction-write-random><clef-random><clef>treble</clef><clef>bass</clef></clef-random><mode-random><mode>M</mode><mode>m</mode></mode-random><displaykeysignature>false</displaykeysignature><harmonicfunction-random><harmonicfunctiontype>diatonictriad</harmonicfunctiontype><harmonicfunctiontype>secdom7th</harmonicfunctiontype></harmonicfunction-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=treble key=GnM hf=IV</example><example>clef=bass key=CnM hf=V7/V</example></examples></harmonicfunction-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21059  -->
+  <question type="musictheory">
+    <name>
+      <text>Harmonische Funktion aufschreiben: ii6 in D-Dur</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> harmonicfunction-write &ndash; feste harmonische Funktion aufschreiben.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; Tonart D-Dur; Funktion ii6; Vorzeichenanzeige an; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Schreibe die T&ouml;ne von ii6 in D-Dur auf dem Bassschl&uuml;ssel.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-harmonicfunction-write</idnumber>
+    <musictheory_musicqtype>harmonicfunction-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_harmonicfunctionwrite_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><harmonicfunction-write><clef>bass</clef><key>DnM</key><displaykeysignature>true</displaykeysignature><harmonicfunction><hfprimary>ii</hfprimary><hfinvext>6</hfinvext><hfsecondary></hfsecondary></harmonicfunction></harmonicfunction-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21062  -->
+  <question type="musictheory">
+    <name>
+      <text>Harmonische Funktion bestimmen (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> harmonicfunction-identify-random &ndash; zuf&auml;llige harmonische Funktionen mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Bass; nur Dur; Vorzeichenanzeige an; Funktionstypen Dominanten-Siebenzen und Sekund&auml;r-Dominanten-Siebenzen; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>clef=treble key=FnM hf=V7</code> und <code>clef=bass key=CnM hf=V65/ii</code>; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme die harmonische Funktion des Beispiels dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-harmonicfunction-identify-random</idnumber>
+    <musictheory_musicqtype>harmonicfunction-identify-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_harmonicfunctionid_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><harmonicfunction-identify-random><clef-random><clef>treble</clef><clef>bass</clef></clef-random><mode-random><mode>M</mode></mode-random><displaykeysignature>true</displaykeysignature><harmonicfunction-random><harmonicfunctiontype>dom7th</harmonicfunctiontype><harmonicfunctiontype>secdom7th</harmonicfunctiontype></harmonicfunction-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=treble key=FnM hf=V7</example><example>clef=bass key=CnM hf=V65/ii</example></examples></harmonicfunction-identify-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21061  -->
+  <question type="musictheory">
+    <name>
+      <text>Harmonische Funktion bestimmen: V6 in a-Moll</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> harmonicfunction-identify &ndash; feste harmonische Funktion bestimmen.</p><p><strong>Einstellungen:</strong> Diskantschl&uuml;ssel; Tonart a-Moll; Funktion V6; Vorzeichenanzeige aus; Antwort-Typen diatonische Dreikl&auml;nge und Sekund&auml;r-Dominanten-Dreikl&auml;nge; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme die angezeigte harmonische Funktion in a-Moll.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-harmonicfunction-identify</idnumber>
+    <musictheory_musicqtype>harmonicfunction-identify</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_harmonicfunctionid_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><harmonicfunction-identify><harmonicfunction-responsetypes><harmonicfunctiontype>diatonictriad</harmonicfunctiontype><harmonicfunctiontype>secdomtriad</harmonicfunctiontype></harmonicfunction-responsetypes><clef>treble</clef><key>Anm</key><displaykeysignature>false</displaykeysignature><harmonicfunction><hfprimary>V</hfprimary><hfinvext>6</hfinvext><hfsecondary>none</hfsecondary></harmonicfunction></harmonicfunction-identify></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21047  -->
+  <question type="musictheory">
+    <name>
+      <text>Intervall bestimmen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> interval-identify &ndash; festes Bestimmen eines Intervalls.</p><p><strong>Einstellungen:</strong> Altschl&uuml;ssel; Note D4; Richtung &uuml;ber; Qualit&auml;t &uuml;berm&auml;&szlig;ig (A); Gr&ouml;&szlig;e 4; harmonische Wiedergabe; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme das Intervall, das &uuml;ber D4 notiert ist.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-interval-identify</idnumber>
+    <musictheory_musicqtype>interval-identify</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><interval-identify><clef>alto</clef><givennote><letter>D</letter><accidental>n</accidental><register>4</register></givennote><direction>above</direction><size>4</size><quality>A</quality></interval-identify></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>harmonic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21048  -->
+  <question type="musictheory">
+    <name>
+      <text>Intervall bestimmen (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> interval-identify-random &ndash; zuf&auml;llige Intervalle mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Bass/Tenor; Qualit&auml;ten M/m/P; Gr&ouml;&szlig;en 2/3/5; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>clef=bass direction=below quality=M size=2 note=G3</code> und <code>clef=tenor direction=above quality=P size=5 note=D4</code>; melodische Wiedergabe; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme das Intervall des Beispiels dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-interval-identify-random</idnumber>
+    <musictheory_musicqtype>interval-identify-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><interval-identify-random><clef-random><clef>bass</clef><clef>tenor</clef></clef-random><quality-random><quality>M</quality><quality>m</quality><quality>P</quality></quality-random><size-random><size>2</size><size>3</size><size>5</size></size-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=bass direction=below quality=M size=2 note=G3</example><example>clef=tenor direction=above quality=P size=5 note=D4</example></examples></interval-identify-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21046  -->
+  <question type="musictheory">
+    <name>
+      <text>Intervall notieren (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> interval-write-random &ndash; zuf&auml;llige Intervalle mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Alt; Richtungen &uuml;ber/unter; Qualit&auml;ten P/m; Gr&ouml;&szlig;en 4/6; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>clef=treble direction=below quality=P size=4 note=G4</code> und <code>clef=alto direction=above quality=m size=6 note=G3</code>; harmonische Wiedergabe; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Notiere das Intervall des Beispiels dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-interval-write-random</idnumber>
+    <musictheory_musicqtype>interval-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><interval-write-random><clef-random><clef>treble</clef><clef>alto</clef></clef-random><direction-random><direction>above</direction><direction>below</direction></direction-random><quality-random><quality>P</quality><quality>m</quality></quality-random><size-random><size>4</size><size>6</size></size-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=treble direction=below quality=P size=4 note=G4</example><example>clef=alto direction=above quality=m size=6 note=G3</example></examples></interval-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>harmonic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21045  -->
+  <question type="musictheory">
+    <name>
+      <text>Intervall notieren: große Terz unter E3</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> interval-write &ndash; festes Notieren eines Intervalls.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; Richtung unter; Qualit&auml;t gro&szlig; (M); Gr&ouml;&szlig;e 3; Note E3; harmonische Wiedergabe; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Notiere eine gro&szlig;e Terz unter der gegebenen Note E3.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-interval-write</idnumber>
+    <musictheory_musicqtype>interval-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><interval-write><clef>bass</clef><givennote><letter>E</letter><accidental>n</accidental><register>3</register></givennote><direction>below</direction><size>3</size><quality>M</quality></interval-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>harmonic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21070  -->
+  <question type="musictheory">
+    <name>
+      <text>Mehrstimmigen Satz aufschreiben (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> polyphony-write-random &ndash; zuf&auml;llige mehrstimmige S&auml;tze mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Diskantschl&uuml;ssel; 3/4-Takt; 1 Takt; zwei Stimmen; Kompositions-Preset „advanced" mit C-Dur, Pausen, Wellenkontur und Dominanzkadenz; eigene Beispiele <code>C4:q,D4:q,E4:q|C4:h,G4:q</code> und <code>E4:q,F4:q,G4:q|E4:q,C4:h</code>; Metronom an; Chor; Tempo 76 BPM; Teilpunkte pro Ereignis.</p><p><strong>Aufgabe:</strong> H&ouml;re und notiere beide Stimmen des Beispiels dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-polyphony-write-random</idnumber>
+    <musictheory_musicqtype>polyphony-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_polyphony_creditbyevent</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><polyphony-write-random><clef>treble</clef><timesig>3/4</timesig><measures>1</measures><compositionpreset>advanced</compositionpreset><compositionkeymode>CnM</compositionkeymode><compositionrests>some</compositionrests><compositiondensity>medium</compositiondensity><compositioncontour>wave</compositioncontour><compositionvoices>2</compositionvoices><compositioncadence>dominant</compositioncadence><compositioninversions></compositioninversions><compositionsevenths></compositionsevenths><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>C4:q,D4:q,E4:q|C4:h,G4:q</example><example>E4:q,F4:q,G4:q|E4:q,C4:h</example></examples></polyphony-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>76</musictheory_tempo>
+    <musictheory_instrument>choir</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>1</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21069  -->
+  <question type="musictheory">
+    <name>
+      <text>Mehrstimmigen Satz aufschreiben: zwei Stimmen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> polyphony-write &ndash; fester polyphoner Diktat.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; 3/4-Takt; 1 Takt; zwei Stimmen <code>G3:q,A3:q,B3:q</code> und <code>G3:q,B3:h</code>; erste Note jeder Stimme angezeigt; Orgel; Tempo 80 BPM; Teilpunkte pro Ereignis.</p><p><strong>Aufgabe:</strong> H&ouml;re beide Stimmen und notiere sie.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-polyphony-write</idnumber>
+    <musictheory_musicqtype>polyphony-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_polyphony_creditbyevent</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><polyphony-write><clef>bass</clef><timesig>3/4</timesig><measures>1</measures><polyphony>G3:q,A3:q,B3:q
+G3:q,B3:h</polyphony></polyphony-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>80</musictheory_tempo>
+    <musictheory_instrument>organ</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>1</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21066  -->
+  <question type="musictheory">
+    <name>
+      <text>Melodie aufschreiben (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> melody-write-random &ndash; zuf&auml;llige Melodien mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Altschl&uuml;ssel; 4/4-Takt; 1 Takt; erlaubte Notenwerte q/h; Kompositions-Preset „beginner" mit D-Dur, Bogenkontur und Dominanzkadenz; eigene Beispiele <code>E4:h,F4:h</code> und ABC <code>L:1/4 E F E F</code>; Metronom an; erste Note angezeigt; Fl&ouml;te; Tempo 100 BPM; Teilpunkte pro Ereignis.</p><p><strong>Aufgabe:</strong> H&ouml;re und notiere die Melodie dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-melody-write-random</idnumber>
+    <musictheory_musicqtype>melody-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_melody_creditbynote</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><melody-write-random><clef>alto</clef><timesig>4/4</timesig><measures>1</measures><compositionpreset>beginner</compositionpreset><compositionkeymode>DnM</compositionkeymode><compositionrests>none</compositionrests><compositiondensity>medium</compositiondensity><compositioncontour>arch</compositioncontour><compositionvoices>2</compositionvoices><compositioncadence>dominant</compositioncadence><compositioninversions></compositioninversions><compositionsevenths></compositionsevenths><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>E4:h,F4:h</example><example>L:1/4 E F E F</example></examples></melody-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>100</musictheory_tempo>
+    <musictheory_instrument>flute</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>1</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>1</musictheory_showfirstnote>
+    <musictheory_alloweddurations>h,q</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21065  -->
+  <question type="musictheory">
+    <name>
+      <text>Melodie aufschreiben: drei Viertel im Bass</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> melody-write &ndash; fester Melodie-Diktat.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; 3/4-Takt; 1 Takt; Melodie <code>G3:q,B3:q,D4:q</code>; erlaubte Notenwerte q/h; Referenznote G3; Cello; Tempo 72 BPM; Wiedergabelimit 1; Instrumentenwahl durch Sch&uuml;ler an; Teilpunkte pro Ereignis.</p><p><strong>Aufgabe:</strong> H&ouml;re die Melodie und notiere sie.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-melody-write</idnumber>
+    <musictheory_musicqtype>melody-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_melody_creditbynote</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><melody-write><clef>bass</clef><timesig>3/4</timesig><measures>1</measures><melody>G3:q,B3:q,D4:q</melody></melody-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference>G3</musictheory_reference>
+    <musictheory_replaylimit>1</musictheory_replaylimit>
+    <musictheory_tempo>72</musictheory_tempo>
+    <musictheory_instrument>cello</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>1</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>h,q</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21034  -->
+  <question type="musictheory">
+    <name>
+      <text>Note aufschreiben (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> note-write-random &ndash; zuf&auml;llige Note aufschreiben mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Bass/Alt; Vorzeichen einbeziehen an; Register aus; doppelte Vorzeichen erlaubt; verwirrende Tonarten vermeiden an; eigene Beispiele <code>clef=bass note=G3</code> und <code>clef=alto note=Db4</code>; ein Beispiel pro Versuch; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Notiere die Note des Beispiels dieses Versuchs auf dem Notensystem.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-note-write-random</idnumber>
+    <musictheory_musicqtype>note-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_note_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><note-write-random><clef-random><clef>bass</clef><clef>alto</clef></clef-random><considerregister>false</considerregister><includealterations>true</includealterations><avoiddoubleaccidentals>false</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=bass note=G3</example><example>clef=alto note=Db4</example></examples></note-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21033  -->
+  <question type="musictheory">
+    <name>
+      <text>Note aufschreiben: B2 im Bassschlüssel</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> note-write &ndash; eine fest gegebene Note aufschreiben.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; Note B2 (engl. B&#9837;2); Vorzeichen einbeziehen an; Register einbeziehen an; Klaviatur optional (Sch&uuml;lerwahl); Alles-oder-nichts-Bewertung; Tempo 80 BPM; Klavier-Wiedergabe.</p><p><strong>Aufgabe:</strong> Notiere die Note B2 auf dem Bassschl&uuml;ssel.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-note-write</idnumber>
+    <musictheory_musicqtype>note-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_note_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><note-write><considerregister>true</considerregister><includealterations>true</includealterations><note><letter>B</letter><accidental>b</accidental><register>2</register></note><clef>bass</clef></note-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>80</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>1</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21035  -->
+  <question type="musictheory">
+    <name>
+      <text>Note bestimmen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> note-identify &ndash; eine fest gegebene Note bestimmen.</p><p><strong>Einstellungen:</strong> Altschl&uuml;ssel; Note E&#9837;4 (Es4); Vorzeichen einbeziehen an; Register aus; Alles-oder-nichts-Bewertung; Klavier-Wiedergabe.</p><p><strong>Aufgabe:</strong> Bestimme die angezeigte Note als Buchstaben und Vorzeichen.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-note-identify</idnumber>
+    <musictheory_musicqtype>note-identify</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><note-identify><considerregister>false</considerregister><includealterations>true</includealterations><note><letter>E</letter><accidental>b</accidental><register>4</register></note><clef>alto</clef></note-identify></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21036  -->
+  <question type="musictheory">
+    <name>
+      <text>Note bestimmen (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> note-identify-random &ndash; zuf&auml;llige Note bestimmen mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Tenor; Vorzeichen aus; Register an; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>clef=treble note=A4</code> und <code>clef=tenor note=C4</code>; ein Beispiel pro Versuch; Alles-oder-nichts-Bewertung; Cembalo-Wiedergabe.</p><p><strong>Aufgabe:</strong> Bestimme die angezeigte Note inklusive Oktave (Register).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-note-identify-random</idnumber>
+    <musictheory_musicqtype>note-identify-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><note-identify-random><clef-random><clef>treble</clef><clef>tenor</clef></clef-random><considerregister>true</considerregister><includealterations>false</includealterations><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=treble note=A4</example><example>clef=tenor note=C4</example></examples></note-identify-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>harpsichord</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21038  -->
+  <question type="musictheory">
+    <name>
+      <text>Note nach Gehör aufschreiben</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> note-aural-write &ndash; Note nach Gehör aufschreiben (h&ouml;ren und notieren).</p><p><strong>Einstellungen:</strong> Tenorschl&uuml;ssel; Zielnote A3; Vorzeichen aus; Register an; Referenznote C4; Klarinette; Tempo 76 BPM; Klaviatur optional (Sch&uuml;lerwahl); Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> H&ouml;re die gespielte Note und notiere A3 auf dem Tenorschl&uuml;ssel.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-note-aural-write</idnumber>
+    <musictheory_musicqtype>note-aural-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_note_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><note-write><considerregister>true</considerregister><includealterations>false</includealterations><note><letter>A</letter><accidental>n</accidental><register>3</register></note><clef>tenor</clef></note-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference>C4</musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>76</musictheory_tempo>
+    <musictheory_instrument>clarinet</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>1</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21037  -->
+  <question type="musictheory">
+    <name>
+      <text>Note nach Gehör bestimmen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> note-aural-identify &ndash; Note nach Gehör bestimmen (h&ouml;ren und benennen).</p><p><strong>Einstellungen:</strong> Diskantschl&uuml;ssel; Zielnote D&#9839;4 (Dis4); Vorzeichen an; Register an; E-Piano; Tempo 110 BPM; Wiedergabelimit 2; Instrumentenwahl durch Sch&uuml;ler an; „Play my answer" aus; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> H&ouml;re die gespielte Note und bestimme Buchstabe, Vorzeichen und Oktave.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-note-aural-identify</idnumber>
+    <musictheory_musicqtype>note-aural-identify</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><note-identify><considerregister>true</considerregister><includealterations>true</includealterations><note><letter>D</letter><accidental>#</accidental><register>4</register></note><clef>treble</clef></note-identify></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>2</musictheory_replaylimit>
+    <musictheory_tempo>110</musictheory_tempo>
+    <musictheory_instrument>epiano</musictheory_instrument>
+    <musictheory_playanswer>0</musictheory_playanswer>
+    <musictheory_studentinstrument>1</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21071  -->
+  <question type="musictheory">
+    <name>
+      <text>Partitur analysieren</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> score-analysis &ndash; feste Partitur-Analyse mit markierten Noten-Aufgaben.</p><p><strong>Einstellungen:</strong> ABC-Score in 3/4, G-Dur: <code>G A B | c d e |</code>; zwei Task-Gruppen; Notenwort-Dropdown-Markierungen an G und c; Notenwert-Dropdown-Markierung an B; Shuffle aus; Teilpunkte pro Markierung; Score-Wiedergabe verf&uuml;gbar.</p><p><strong>Aufgabe:</strong> Analysiere die markierten Noten und Notenwerte im angezeigten Score.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-score-analysis</idnumber>
+    <musictheory_musicqtype>score-analysis</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_scoreanalysis_creditbymark</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><score-analysis><abc>X:1
+M:3/4
+L:1/4
+K:G
+G A B|c d e|</abc><tasks>{&quot;version&quot;:1,&quot;tasks&quot;:[{&quot;id&quot;:&quot;t1&quot;,&quot;prompt&quot;:&quot;Name the marked notes.&quot;,&quot;color&quot;:&quot;#f5a3b8&quot;,&quot;targetKind&quot;:&quot;note&quot;,&quot;answerType&quot;:&quot;select&quot;,&quot;choices&quot;:[&quot;G&quot;,&quot;A&quot;,&quot;B&quot;,&quot;C&quot;,&quot;D&quot;,&quot;E&quot;],&quot;marks&quot;:[{&quot;id&quot;:&quot;m1&quot;,&quot;targets&quot;:[{&quot;startChar&quot;:20,&quot;endChar&quot;:21,&quot;kind&quot;:&quot;note&quot;}],&quot;correct&quot;:[&quot;G&quot;]},{&quot;id&quot;:&quot;m2&quot;,&quot;targets&quot;:[{&quot;startChar&quot;:26,&quot;endChar&quot;:27,&quot;kind&quot;:&quot;note&quot;}],&quot;correct&quot;:[&quot;C&quot;]}]},{&quot;id&quot;:&quot;t2&quot;,&quot;prompt&quot;:&quot;Identify the note value at mark 2.1.&quot;,&quot;color&quot;:&quot;#8ecae6&quot;,&quot;targetKind&quot;:&quot;rhythm&quot;,&quot;answerType&quot;:&quot;select&quot;,&quot;choices&quot;:[&quot;Quarter note&quot;,&quot;Half note&quot;,&quot;Eighth note&quot;],&quot;marks&quot;:[{&quot;id&quot;:&quot;m3&quot;,&quot;targets&quot;:[{&quot;startChar&quot;:24,&quot;endChar&quot;:25,&quot;kind&quot;:&quot;note&quot;}],&quot;correct&quot;:[&quot;Quarter note&quot;]}]}]}</tasks></score-analysis></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21072  -->
+  <question type="musictheory">
+    <name>
+      <text>Partitur-Stücke zuordnen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> score-match &ndash; festes Score-Matching mit einem angezeigten Score und drei Audio-Clips.</p><p><strong>Einstellungen:</strong> One-Score-Modus; ABC-Score in 3/4, F-Dur: <code>F G A | B c d | e f g |</code>; Regionen A/B/C f&uuml;r Takte 1/2/3; Clips 1/2/3 den entsprechenden Takte zugeordnet; Prompts gemischt; Optionen nicht gemischt; Teilpunkte pro Prompt.</p><p><strong>Aufgabe:</strong> H&ouml;re jeden Clip und ordne ihn dem richtigen Takt zu.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-score-match</idnumber>
+    <musictheory_musicqtype>score-match</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_scorematch_creditbyprompt</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><score-match><scorematch>{&quot;mode&quot;:&quot;single-score&quot;,&quot;score&quot;:&quot;X:1\nM:3\/4\nL:1\/4\nK:F\nF G A|B c d|e f g|&quot;,&quot;regions&quot;:[{&quot;id&quot;:&quot;r1&quot;,&quot;label&quot;:&quot;A&quot;,&quot;type&quot;:&quot;measure&quot;,&quot;fromMeasure&quot;:1,&quot;toMeasure&quot;:1},{&quot;id&quot;:&quot;r2&quot;,&quot;label&quot;:&quot;B&quot;,&quot;type&quot;:&quot;measure&quot;,&quot;fromMeasure&quot;:2,&quot;toMeasure&quot;:2},{&quot;id&quot;:&quot;r3&quot;,&quot;label&quot;:&quot;C&quot;,&quot;type&quot;:&quot;measure&quot;,&quot;fromMeasure&quot;:3,&quot;toMeasure&quot;:3}],&quot;options&quot;:[],&quot;prompts&quot;:[{&quot;id&quot;:&quot;p1&quot;,&quot;label&quot;:&quot;Clip 1&quot;,&quot;audio&quot;:{&quot;fromMeasure&quot;:1,&quot;toMeasure&quot;:1},&quot;correct&quot;:[&quot;r1&quot;]},{&quot;id&quot;:&quot;p2&quot;,&quot;label&quot;:&quot;Clip 2&quot;,&quot;audio&quot;:{&quot;fromMeasure&quot;:2,&quot;toMeasure&quot;:2},&quot;correct&quot;:[&quot;r2&quot;]},{&quot;id&quot;:&quot;p3&quot;,&quot;label&quot;:&quot;Clip 3&quot;,&quot;audio&quot;:{&quot;fromMeasure&quot;:3,&quot;toMeasure&quot;:3},&quot;correct&quot;:[&quot;r3&quot;]}],&quot;shufflePrompts&quot;:true,&quot;shuffleOptions&quot;:false}</scorematch></score-match></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21064  -->
+  <question type="musictheory">
+    <name>
+      <text>Rhythmus aufschreiben (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> rhythm-write-random &ndash; zuf&auml;lliger Rhythmus mit kanonischen und ABC-Beispielen.</p><p><strong>Einstellungen:</strong> 2/4-Takt; 2 Takte; erlaubte Notenwerte q/e; Kompositions-Preset „custom" mit dichtem Rhythmus und Pausen; eigene Beispiele <code>q,e,e,q,q</code> und ABC <code>L:1/4 C D E z</code>; Metronom an; Count-In an; Holzblock; Tempo 92 BPM; Teilpunkte pro Onset.</p><p><strong>Aufgabe:</strong> H&ouml;re und notiere den Rhythmus dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-rhythm-write-random</idnumber>
+    <musictheory_musicqtype>rhythm-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_rhythm_creditbynote</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><rhythm-write-random><timesig>2/4</timesig><measures>2</measures><compositionpreset>custom</compositionpreset><compositionkeymode>CnM</compositionkeymode><compositionrests>some</compositionrests><compositiondensity>dense</compositiondensity><compositioncontour></compositioncontour><compositionvoices>2</compositionvoices><compositioncadence>tonic</compositioncadence><compositioninversions></compositioninversions><compositionsevenths></compositionsevenths><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>q,e,e,q,q</example><example>L:1/4 C D E z</example></examples></rhythm-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>92</musictheory_tempo>
+    <musictheory_instrument>woodblock</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>1</musictheory_metronome>
+    <musictheory_countin>1</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>q,e</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21063  -->
+  <question type="musictheory">
+    <name>
+      <text>Rhythmus aufschreiben: 3/4-Takt</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> rhythm-write &ndash; fester Rhythmus-Diktat.</p><p><strong>Einstellungen:</strong> 3/4-Takt; 1 Takt; Rhythmus <code>q,e,e,q</code>; erlaubte Notenwerte q/e; Metronom an; Count-In aus; Holzblock; Tempo 84 BPM; Wiedergabelimit 2; Teilpunkte pro Onset.</p><p><strong>Aufgabe:</strong> H&ouml;re den Rhythmus und notiere ihn.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-rhythm-write</idnumber>
+    <musictheory_musicqtype>rhythm-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_rhythm_creditbynote</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><rhythm-write><timesig>3/4</timesig><measures>1</measures><rhythm>q,e,e,q</rhythm></rhythm-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>2</musictheory_replaylimit>
+    <musictheory_tempo>84</musictheory_tempo>
+    <musictheory_instrument>woodblock</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>1</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>q,e</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21050  -->
+  <question type="musictheory">
+    <name>
+      <text>Tonleiter aufschreiben (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> scale-write-random &ndash; zuf&auml;llige Tonleitern mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Alt; Leiter-Typen nat&uuml;rlich/harmonisch; Vorzeichenanzeige aus; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>clef=treble tonic=E4 scaletype=natural</code> und <code>clef=alto tonic=G3 scaletype=harmonic</code>; Teilpunkte f&uuml;r jede korrekte Note.</p><p><strong>Aufgabe:</strong> Schreibe die gew&auml;hlte Moll-Tonleiter im angezeigten Schl&uuml;ssel.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-scale-write-random</idnumber>
+    <musictheory_musicqtype>scale-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_scale_creditbynote</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><scale-write-random><displaykeysignature>false</displaykeysignature><clef-random><clef>treble</clef><clef>alto</clef></clef-random><scaletype-random><scaletype>natural</scaletype><scaletype>harmonic</scaletype></scaletype-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=treble tonic=E4 scaletype=natural</example><example>clef=alto tonic=G3 scaletype=harmonic</example></examples></scale-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21049  -->
+  <question type="musictheory">
+    <name>
+      <text>Tonleiter aufschreiben: A-Dur</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> scale-write &ndash; festes Notieren einer Tonleiter.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; Tonika A2; Leiter-Typ Dur; Vorzeichenanzeige an; Teilpunkte f&uuml;r jede korrekte Note.</p><p><strong>Aufgabe:</strong> Schreibe die A-Dur-Tonleiter auf dem Bassschl&uuml;ssel.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-scale-write</idnumber>
+    <musictheory_musicqtype>scale-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_scale_creditbynote</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><scale-write><clef>bass</clef><tonic><letter>A</letter><accidental>n</accidental><register>2</register></tonic><displaykeysignature>true</displaykeysignature><scaletype>major</scaletype></scale-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21051  -->
+  <question type="musictheory">
+    <name>
+      <text>Tonleiter bestimmen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> scale-identify &ndash; festes Bestimmen einer Tonleiter.</p><p><strong>Einstellungen:</strong> Diskantschl&uuml;ssel; Tonika D4; Leiter-Typ nat&uuml;rlich Moll; m&ouml;gliche Antworten Dur/nat&uuml;rlich/harmonisch/melodisch; Vorzeichenanzeige aus; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme die angezeigte Tonleiter.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-scale-identify</idnumber>
+    <musictheory_musicqtype>scale-identify</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><scale-identify><possiblescalesinresponse><possiblescaletype>major</possiblescaletype><possiblescaletype>natural</possiblescaletype><possiblescaletype>harmonic</possiblescaletype><possiblescaletype>melodic</possiblescaletype></possiblescalesinresponse><clef>treble</clef><tonic><letter>D</letter><accidental>n</accidental><register>4</register></tonic><displaykeysignature>false</displaykeysignature><scaletype>natural</scaletype></scale-identify></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21052  -->
+  <question type="musictheory">
+    <name>
+      <text>Tonleiter bestimmen (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> scale-identify-random &ndash; zuf&auml;llige Tonleitern mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Bass/Alt; m&ouml;gliche Antworten Dur/nat&uuml;rlich/harmonisch; generierte Leiter-Typen Dur/nat&uuml;rlich; Vorzeichenanzeige aus; verwirrende Tonarten und doppelte Vorzeichen erlaubt; eigene Beispiele <code>clef=bass tonic=C3 scaletype=major</code> und <code>clef=alto tonic=F3 scaletype=natural</code>; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme die Tonleiter des Beispiels dieses Versuchs.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-scale-identify-random</idnumber>
+    <musictheory_musicqtype>scale-identify-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><scale-identify-random><possiblescalesinresponse><possiblescaletype>major</possiblescaletype><possiblescaletype>natural</possiblescaletype><possiblescaletype>harmonic</possiblescaletype></possiblescalesinresponse><displaykeysignature>false</displaykeysignature><clef-random><clef>bass</clef><clef>alto</clef></clef-random><scaletype-random><scaletype>major</scaletype><scaletype>natural</scaletype></scaletype-random><avoiddoubleaccidentals>false</avoiddoubleaccidentals><avoidconfusingkeys>false</avoidconfusingkeys><examples><example>clef=bass tonic=C3 scaletype=major</example><example>clef=alto tonic=F3 scaletype=natural</example></examples></scale-identify-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21043  -->
+  <question type="musictheory">
+    <name>
+      <text>Vorzeichen bestimmen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> keysignature-identify &ndash; festes Bestimmen von Vorzeichen.</p><p><strong>Einstellungen:</strong> Tenorschl&uuml;ssel; Tonart B-Moll (engl. B&#9837;-Moll); Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme das angezeigte Vorzeichen.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-keysignature-identify</idnumber>
+    <musictheory_musicqtype>keysignature-identify</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><keysignature-identify><clef>tenor</clef><key>Bbm</key></keysignature-identify></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21044  -->
+  <question type="musictheory">
+    <name>
+      <text>Vorzeichen bestimmen (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> keysignature-identify-random &ndash; zuf&auml;llige Vorzeichen mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Alt; nur Moll; verwirrende Tonarten erlaubt; doppelte Vorzeichen vermeiden; eigene Beispiele <code>clef=treble key=F#m</code> (fis-Moll) und <code>clef=alto key=Cnm</code>; ein Beispiel pro Versuch; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Bestimme das Vorzeichen der gew&auml;hlten Moll-Tonart.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-keysignature-identify-random</idnumber>
+    <musictheory_musicqtype>keysignature-identify-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><keysignature-identify-random><clef-random><clef>treble</clef><clef>alto</clef></clef-random><mode-random><mode>m</mode></mode-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>false</avoidconfusingkeys><examples><example>clef=treble key=F#m</example><example>clef=alto key=Cnm</example></examples></keysignature-identify-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21042  -->
+  <question type="musictheory">
+    <name>
+      <text>Vorzeichen notieren (zufällig)</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> keysignature-write-random &ndash; zuf&auml;llige Vorzeichen mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Schl&uuml;ssel Diskant/Bass; nur Dur; verwirrende Tonarten und doppelte Vorzeichen vermeiden; eigene Beispiele <code>clef=treble key=DnM</code> (D-Dur) und <code>clef=bass key=AnM</code> (A-Dur); ein Beispiel pro Versuch; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Notiere das Vorzeichen der gew&auml;hlten Dur-Tonart auf dem Notensystem.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-keysignature-write-random</idnumber>
+    <musictheory_musicqtype>keysignature-write-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><keysignature-write-random><clef-random><clef>treble</clef><clef>bass</clef></clef-random><mode-random><mode>M</mode></mode-random><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>clef=treble key=DnM</example><example>clef=bass key=AnM</example></examples></keysignature-write-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21041  -->
+  <question type="musictheory">
+    <name>
+      <text>Vorzeichen notieren: B-Dur</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> keysignature-write &ndash; festes Notieren von Vorzeichen.</p><p><strong>Einstellungen:</strong> Bassschl&uuml;ssel; Tonart B-Dur (engl. B&#9837;-Dur); Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Notiere das Vorzeichen von B-Dur auf dem Bassschl&uuml;ssel.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-keysignature-write</idnumber>
+    <musictheory_musicqtype>keysignature-write</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_all_or_nothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><keysignature-write><clef>bass</clef><key>BbM</key></keysignature-write></options>]]></musictheory_optionsxml>
+    <musictheory_randomoptionsxml></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+<!-- question: 21040  -->
+  <question type="musictheory">
+    <name>
+      <text>Zufälligen Ton auf der Klaviatur spielen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Fragetyp:</strong> keyboard-input-random &ndash; zuf&auml;lliger Einzelton auf der Klaviatur mit eigenen Beispielen.</p><p><strong>Einstellungen:</strong> Vorzeichen an; Register aus; doppelte Vorzeichen und verwirrende Tonarten vermeiden; eigene Beispiele <code>note=C#4</code> (Cis4) und <code>note=F4</code>; ein Ziel pro Versuch; Alles-oder-nichts-Bewertung.</p><p><strong>Aufgabe:</strong> Spiele den Zielton dieses Versuchs auf der Klaviatur.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber>mt-all-keyboard-input-random</idnumber>
+    <musictheory_musicqtype>keyboard-input-random</musictheory_musicqtype>
+    <musictheory_gradingstrategy>qtype_musictheory_strategy_keyboard_allornothing</musictheory_gradingstrategy>
+    <musictheory_optionsxml></musictheory_optionsxml>
+    <musictheory_randomoptionsxml><![CDATA[<?xml version="1.0" encoding="UTF-8"?><options><keyboard-input-random><includealterations>true</includealterations><considerregister>false</considerregister><avoiddoubleaccidentals>true</avoiddoubleaccidentals><avoidconfusingkeys>true</avoidconfusingkeys><examples><example>note=C#4</example><example>note=F4</example></examples></keyboard-input-random></options>]]></musictheory_randomoptionsxml>
+    <musictheory_reference></musictheory_reference>
+    <musictheory_replaylimit>0</musictheory_replaylimit>
+    <musictheory_tempo>90</musictheory_tempo>
+    <musictheory_instrument>piano</musictheory_instrument>
+    <musictheory_playanswer>1</musictheory_playanswer>
+    <musictheory_studentinstrument>0</musictheory_studentinstrument>
+    <musictheory_metronome>0</musictheory_metronome>
+    <musictheory_countin>0</musictheory_countin>
+    <musictheory_useembeddedaudio>0</musictheory_useembeddedaudio>
+    <musictheory_intervalplayback>melodic</musictheory_intervalplayback>
+    <musictheory_showfirstnote>0</musictheory_showfirstnote>
+    <musictheory_alloweddurations>w,h,h.,q,q.,e,e.,s,q*2/3,e*2/3,s*2/3</musictheory_alloweddurations>
+    <musictheory_notenaming></musictheory_notenaming>
+    <musictheory_keyboardinput>0</musictheory_keyboardinput>
+    <shownumcorrect>0</shownumcorrect>
+  </question>
+
+</quiz>
