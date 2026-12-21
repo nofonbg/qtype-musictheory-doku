@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 33: melody-write — Melodie aufschreiben</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 33 · Gruppe „Rhythmus, Melodie, Progression“ · <code>melody-write</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">33.</span> <code>melody-write</code> — Melodie aufschreiben</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Rhythmus, Melodie, Progression</b></span>
+  <span class="chip">Zufallsversion: <b>nein</b></span>
+  <span class="chip">Editier-Formular: <b>add_melody_write_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts · Teilpunkte pro Note</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Gehörte Melodie auf dem Schlüssel notieren (Tonhöhen + Werte).</p>
+<p style="margin-top:.5em"><b>Optionen:</b> Referenznote; 1 Wiedergabe; Instrumentenwahl; „Play my answer".</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> <b>Bass, 3/4, 1 Takt</b>, Melodie <code>G3:q,B3:q,D4:q</code> (drei Viertel), Cello, 72 BPM, <b>1 Wiedergabe</b>, Referenznote <b>G3</b>.</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Schuler notiert <b>G3, B3, D4</b> als Viertel im Bass. Teilpunkte pro Note (<code>melody_creditbynote</code>).</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Schlüssel; Taktart; Taktanzahl; erlaubte Werte; <b>Material</b>: Token-Liste (<code>G3:q,B3:q,D4:q</code>), <b>ABC-Textarea</b> oder <b>graphischer Editor</b>; Preset/Generieren; Audio: <b>Referenznote</b>, Instrument (Cello), Tempo, Limit, Instrumentenwahl, „Play my answer".</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Anzeige für Lernende</b> · <b>Anforderungen an die Antwort</b> · <b>Material generieren</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>Notenschlüssel <code>musictheory_clef</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Taktart <code>musictheory_melodytimesig</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>4/4</code></td>
+  </tr>
+  <tr>
+    <td>Anzahl der Takte <code>musictheory_melodymeasures</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Ersten Ton (oder Akkord) anzeigen <code>musictheory_showfirstnote</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td><code>musictheory_alloweddurations[0…10]</code></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>12 Einträge — je ein Häkchen/Wert pro Option.</td>
+  </tr>
+  <tr>
+    <td>Klavier-Eingabe <code>musictheory_keyboardinput</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Melodie <code>musictheory_melody</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Import aus ABC-Notation <code>musictheory_melody_abc</code></td>
+    <td><span class="typ">Textarea</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_generate_intro</code></td>
+    <td><span class="typ">statisch</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Schwierigkeitsvoreinstellung <code>musictheory_compositionpreset</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>intermediate</code></td>
+  </tr>
+  <tr>
+    <td>Tonart für das generierte Material <code>musictheory_compositionkeymode</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>CnM</code></td>
+  </tr>
+  <tr>
+    <td>Pausen im generierten Material <code>musictheory_compositionrests</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Rhythmische Dichte <code>musictheory_compositiondensity</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Melodischer Verlauf <code>musictheory_compositioncontour</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Schlusskadenz <code>musictheory_compositioncadence</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>tonic</code></td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Metronom abspielen <code>musictheory_metronome</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Einen Takt Metronom vor dem Start abspielen <code>musictheory_countin</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Im Fragetext eingebettetes Audio verwenden <code>musictheory_useembeddedaudio</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="32-rhythm-write-random.html">← Zurück: Typ 32</a>
+  <a href="34-melody-write-random.html">Weiter: Typ 34 →</a></div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 8: keyboard-input-random — Zufälligen Ton auf Klaviatur spielen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 8 · Gruppe „Noten &amp; Keyboard“ · <code>keyboard-input-random</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">8.</span> <code>keyboard-input-random</code> — Zufälligen Ton auf Klaviatur spielen</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Noten &amp; Keyboard</b></span>
+  <span class="chip">Zufallsversion: <b>ja</b></span>
+  <span class="chip">Editier-Formular: <b>add_keyboard_input_random_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Wie 7, Ziel-Ton pro Versuch gezogen.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> 1 Ziel pro Versuch; Filter.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> Pro Versuch z. B. <b>C♯4</b> (aus den Beispielen <code>note=C#4</code>, <code>note=F4</code>).</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Schuler spielt <b>C♯4</b> auf der Klaviatur.</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Eigene Beispiele (<code>note=C#4</code> pro Zeile); Vereinfachungen; Alterationen/Register.</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Anforderungen an die Antwort</b> · <b>Zufallsoptionen</b> · <b>Eigene Beispiele</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>Vorzeichen einbeziehen <code>musictheory_includealterations</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Lage einbeziehen <code>musictheory_considerregister</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Doppelkreuze und Doppel-bs vermeiden <code>musictheory_avoiddoubleaccidentals</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Enharmonisch verwechselbare Tonarten vermeiden <code>musictheory_avoidconfusingkeys</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Eigene Beispiele (eins pro Zeile) <code>musictheory_randomexamples</code></td>
+    <td><span class="typ">Textarea</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="07-keyboard-input.html">← Zurück: Typ 7</a>
+  <a href="09-keysignature-write.html">Weiter: Typ 9 →</a></div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 5: note-aural-write — Note nach Gehör aufschreiben</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 5 · Gruppe „Noten &amp; Keyboard“ · <code>note-aural-write</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">5.</span> <code>note-aural-write</code> — Note nach Gehör aufschreiben</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Noten &amp; Keyboard</b></span>
+  <span class="chip">Zufallsversion: <b>nein</b></span>
+  <span class="chip">Editier-Formular: <b>add_note_aural_write_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Gehörte Note (synthetisiert) auf dem Notensystem notieren.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> Zielnote heard via Instrument; Referenznote vorab; Limit; Klaviatur-Option; „Play my answer".</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> Zuerst Referenznote <b>C4</b>, dann <b>A3</b> auf der <b>Klarinette</b> (76 BPM), Notenschlüssel <b>Tenor</b>.</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Schuler notiert A3 im Tenor-Schlüssel (Klick auf die A-Position, d. h. eine Terz unter der C4-Linie des Tenor-Schlüssels).</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Wie <code>note-write</code> (gleiche Methode) <b>plus</b> Audio-Block mit Referenznote, Wiedergabelimit, Instrument, Tempo.</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Anforderungen an die Antwort</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>Notenschlüssel <code>musictheory_clef</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_givennotenote</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>Cn</code></td>
+  </tr>
+  <tr>
+    <td><code>musictheory_givennoteregister</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>2</code><br>feld deaktiviert, wenn „Lage einbeziehen“ abgewählt ist</td>
+  </tr>
+  <tr>
+    <td>Vorzeichen einbeziehen <code>musictheory_includealterations</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Lage einbeziehen <code>musictheory_considerregister</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Klavier-Eingabe <code>musictheory_keyboardinput</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="04-note-identify-random.html">← Zurück: Typ 4</a>
+  <a href="06-note-aural-identify.html">Weiter: Typ 6 →</a></div>
+
+</main>
+</body>
+</html>

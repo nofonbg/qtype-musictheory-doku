@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 32: rhythm-write-random — Rhythmus zufällig aufschreiben</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 32 · Gruppe „Rhythmus, Melodie, Progression“ · <code>rhythm-write-random</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">32.</span> <code>rhythm-write-random</code> — Rhythmus zufällig aufschreiben</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Rhythmus, Melodie, Progression</b></span>
+  <span class="chip">Zufallsversion: <b>ja</b></span>
+  <span class="chip">Editier-Formular: <b>add_rhythm_write_random_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts · Teilpunkte pro Note</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Wie 31, Rhythmus pro Versuch.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> 2/4, 2 Takte; Metronom + Count-In an; Preset/Beispiele.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> <b>2/4, 2 Takte</b>, Preset „custom" (dicht, mit Pausen) bzw. Beispiel <code>q,e,e,q,q</code>; Metronom + <b>Count-In an</b>.</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Schuler notiert den pro Versuch gezogenen Rhythmus.</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Wie 31, zusätzlich <b>Kompositions-Presets</b> (z. B. „custom, dichter Rhythmus mit Pausen") und <b>eigene ABC-Beispiele</b> (<code>L:1/4 C D E z</code> pro Zeile); Count-In an/aus.</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Anforderungen an die Antwort</b> · <b>Material generieren</b> · <b>Eigene Beispiele</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>Taktart <code>musictheory_rhythmtimesig</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>4/4</code></td>
+  </tr>
+  <tr>
+    <td>Anzahl der Takte <code>musictheory_rhythmmeasures</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td><code>musictheory_alloweddurations[0…10]</code></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>12 Einträge — je ein Häkchen/Wert pro Option.</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_generate_intro</code></td>
+    <td><span class="typ">statisch</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Schwierigkeitsvoreinstellung <code>musictheory_compositionpreset</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>intermediate</code></td>
+  </tr>
+  <tr>
+    <td>Pausen im generierten Material <code>musictheory_compositionrests</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Rhythmische Dichte <code>musictheory_compositiondensity</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Eigene Beispiele (eins pro Zeile) <code>musictheory_randomexamples</code></td>
+    <td><span class="typ">Textarea</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>woodblock</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Metronom abspielen <code>musictheory_metronome</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Einen Takt Metronom vor dem Start abspielen <code>musictheory_countin</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Im Fragetext eingebettetes Audio verwenden <code>musictheory_useembeddedaudio</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="31-rhythm-write.html">← Zurück: Typ 31</a>
+  <a href="33-melody-write.html">Weiter: Typ 33 →</a></div>
+
+</main>
+</body>
+</html>

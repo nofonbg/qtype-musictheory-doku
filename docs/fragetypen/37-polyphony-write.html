@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 37: polyphony-write — mehrstimmigen Satz aufschreiben</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 37 · Gruppe „Polyphonie“ · <code>polyphony-write</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">37.</span> <code>polyphony-write</code> — mehrstimmigen Satz aufschreiben</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Polyphonie</b></span>
+  <span class="chip">Zufallsversion: <b>nein</b></span>
+  <span class="chip">Editier-Formular: <b>add_polyphony_write_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts · Teilpunkte pro Ereignis</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Gehörte <b>zwei Stimmen</b> gleichzeitig notieren.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> erste Note anzeigen; Instrument; Tempo; 1 Takt.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> <b>Bass, 3/4, 1 Takt</b>, Stimme 1 <code>G3:q,A3:q,B3:q</code>, Stimme 2 <code>G3:q,B3:h</code>, Orgel, 80 BPM; <b>erste Note jeder Stimme wird angezeigt</b>.</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Schuler notiert beide Stimmen (Teilpunkte pro Ereignis, <code>polyphony_creditbyevent</code>): Obere Stimme G3–A3–B3 (Viertel), untere G3 (Viertel) + B3 (Halbe).</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Schlüssel; Taktart; Taktanzahl; <b>„erste Note jeder Stimme anzeigen"</b> (Checkbox); <b>Material-Textarea: eine Stimme pro Zeile</b> (Melodie-Format je Zeile, z. B. <code>G3:q,A3:q,B3:q</code> ⏎ <code>G3:q,B3:h</code>) oder Editor; Preset/Generieren; Tastatur-Option; Audio: Instrument (Orgel), Tempo.</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Anzeige für Lernende</b> · <b>Anforderungen an die Antwort</b> · <b>Material generieren</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>Notenschlüssel <code>musictheory_clef</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Taktart <code>musictheory_polyphonytimesig</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>4/4</code></td>
+  </tr>
+  <tr>
+    <td>Anzahl der Takte <code>musictheory_polyphonymeasures</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Ersten Ton (oder Akkord) anzeigen <code>musictheory_showfirstnote</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Mehrstimmiges Material <code>musictheory_polyphony</code></td>
+    <td><span class="typ">Textarea</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Klavier-Eingabe <code>musictheory_keyboardinput</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td><code>musictheory_generate_intro</code></td>
+    <td><span class="typ">statisch</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Schwierigkeitsvoreinstellung <code>musictheory_compositionpreset</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>intermediate</code></td>
+  </tr>
+  <tr>
+    <td>Tonart für das generierte Material <code>musictheory_compositionkeymode</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>CnM</code></td>
+  </tr>
+  <tr>
+    <td>Pausen im generierten Material <code>musictheory_compositionrests</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Melodischer Verlauf <code>musictheory_compositioncontour</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Anzahl der Stimmen <code>musictheory_compositionvoices</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>2</code></td>
+  </tr>
+  <tr>
+    <td>Schlusskadenz <code>musictheory_compositioncadence</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>tonic</code></td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Metronom abspielen <code>musictheory_metronome</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Einen Takt Metronom vor dem Start abspielen <code>musictheory_countin</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Im Fragetext eingebettetes Audio verwenden <code>musictheory_useembeddedaudio</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="36-chordprogression-write-random.html">← Zurück: Typ 36</a>
+  <a href="38-polyphony-write-random.html">Weiter: Typ 38 →</a></div>
+
+</main>
+</body>
+</html>

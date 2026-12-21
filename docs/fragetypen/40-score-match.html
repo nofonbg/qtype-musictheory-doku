@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 40: score-match — Partitur-Stücke zuordnen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 40 · Gruppe „Score-Analyse &amp; Matching“ · <code>score-match</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">40.</span> <code>score-match</code> — Partitur-Stücke zuordnen</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Score-Analyse &amp; Matching</b></span>
+  <span class="chip">Zufallsversion: <b>nein</b></span>
+  <span class="chip">Editier-Formular: <b>add_score_match_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts · Teilpunkte je Zuordnung</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Gehörte <b>Clips</b> den richtigen <b>Taktbereichen</b> der Partitur zuordnen.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> One-Score-Modus; Prompt-Shuffle; 3 Regionen/Clips.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> <b>One-Score-Modus</b>, Score <b>F-Dur, 3/4</b> (<code>F G A | B c d | e f g |</code>); Regionen <b>A/B/C = Takte 1/2/3</b>; <b>Clips 1/2/3</b> = Audio der jeweiligen Takte; Prompts shuffled.</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Schuler ordnet <b>Clip 1 → A, Clip 2 → B, Clip 3 → C</b>. Teilpunkte pro Prompt (<code>scorematch_creditbyprompt</code>). ---</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p><b>Modus-Dropdown</b>: „<b>Eine Partitur: Clips Regionen zuordnen</b>" oder „Mehrere Scores: passenden Ausschnitt wählen"; <b>ABC-Textarea</b>; <b>JS-Regionen-Builder</b> (Name + Taktbereich, z. B. A = Takt 1) und <b>Clip-Zuordnung</b> (Clip → Regions-Antwortpaar); Prompt-Shuffle.</p>
+
+
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>Zuordnungsmodus <code>musictheory_scorematchmode</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>single-score</code></td>
+  </tr>
+  <tr>
+    <td>Angezeigte Partitur (ABC) <code>musictheory_scorematchabc</code></td>
+    <td><span class="typ">Textarea</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="39-score-analysis.html">← Zurück: Typ 39</a></div>
+
+</main>
+</body>
+</html>

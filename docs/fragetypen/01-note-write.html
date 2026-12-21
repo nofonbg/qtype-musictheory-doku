@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 1: note-write — Note aufschreiben</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 1 · Gruppe „Noten &amp; Keyboard" · <code>note-write</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">1.</span> <code>note-write</code> — Note aufschreiben</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Noten &amp; Keyboard</b></span>
+  <span class="chip">Zufallsversion: <b>nein</b> (feste Note)</span>
+  <span class="chip">Editier-Formular: <b>add_note_write_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer — am konkreten Beispiel</h2>
+
+<div class="card">
+  <p><b>Aufgabe:</b> Der Schuler sieht eine Aufgabe im Klartext („Notiere die Note B♭2 im Bassschlüssel")
+  und <b>notiert die gegebene Note auf dem Notensystem</b> — per Klick auf die Zeile/Linie (und Vorzeichen,
+  falls aktiviert). Optional kann die Aufgabe auch über das On-Screen-Klavier beantwortet werden,
+  wenn die Klavier-Eingabe entsprechend freigegeben ist. Abspielen der Aufgabe und der eigenen
+  Antwort ist möglich (Audio-Block).</p>
+</div>
+
+<div class="vorschau">
+  <img src="../vorschau-note-write-de.png" alt="Teilnehmer-Ansicht note-write (deutsch): Aufgabe „Notiere die Note B2 auf dem Bassschlüssel" mit eingeblickter Lösung B♭2 im Bassschlüssel">
+  <div class="caption">
+    Teilnehmer-Ansicht nach Antwortabgabe (Vorschau mit eingeblendeter Musterlösung, deutschsprachiges Moodle):
+    <b>Aufgabe</b> „Notiere die Note B2 auf dem Bassschlüssel" (B2 = deutsche Bezeichnung für B♭)
+    und <b>eingetragene Lösung</b>: Kopf auf der 2. Linie des Bassschlüssels, ♭ davor, blau = Korrekturfarbe.
+    Buttons: „Meine Antwort abspielen" / „Richtige Antwort abspielen".
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Das Beispiel im Detail</h3>
+  <table class="optionen">
+    <tr><th style="width:180px">Frage</th><td>„Notiere die Note B2 auf dem Bassschlüssel." — B2 ist die deutsche Bezeichnung für B♭ (Aufgabentext wird aus den Einstellungen generiert)</td></tr>
+    <tr><th>Material</th><td><b>Bassschlüssel</b>, Note <b>B♭2</b> (im deutschen Notensystem „B") — Vorzeichen einbeziehen ✓, Register beachten ✓</td></tr>
+    <tr><th>Erwartete Antwort</th><td>Der Schuler klickt im Bassschlüssel auf die <b>2. Linie</b> (B-Position) und setzt ein <b>♭</b> davor.
+        Bewertet wird <b>Buchstabe B + Vorzeichen ♭ + Oktave 2</b> (weil „Register beachten" an ist) — Alles oder nichts.</td></tr>
+    <tr><th>Audio</th><td>Tempo 80 BPM, Instrument Klavier, Wiedergabe der eigenen Antwort erlaubt ✓</td></tr>
+  </table>
+</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Das Editierformular für <code>note-write</code> (Moodle: Frage → Bearbeiten → Fragetyp
+„Musiktheorie-Frage" → Subtyp „Note aufschreiben"). Die Formularabschnitte
+erscheinen in dieser Reihenfolge:</p>
+
+<div class="hinweis hovertip">💡 <b>Mauszeiger über einen Feldnamen</b> (gestrichelt unterstrichen)
+bewegen, um einen Screenshot des entsprechenden Abschnitts im deutschen Moodle-Editierformular zu sehen.</div>
+
+<table class="optionen">
+  <tr><th style="width:220px">Feld</th><th style="width:120px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Musikalisches Material"</td></tr>
+  <tr>
+    <td><span class="hovertarget">Notenschlüssel <code>musictheory_clef</code>
+      <span class="hoverpanel"><img src="../hover/note-write-material.png" alt="Editierformular-Abschnitt Musikalisches Material: Notenschlüssel auf Bassschlüssel, Note B in Register 2">
+        <span class="hovercap">Abschnitt „Musikalisches Material" (Beispielfrage): Notenschlüssel = Bassschlüssel, Note = B + Register 2.</span></span></span></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Violinschlüssel · Bassschlüssel · <b>Bassschlüssel</b> (im Beispiel) · Altschlüssel · Tenorschlüssel · Großes System</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Gegebene Note <code>musictheory_givennote*</code>
+      <span class="hoverpanel"><img src="../hover/note-write-material.png" alt="Editierformular-Abschnitt Musikalisches Material: Note B, Register 2">
+        <span class="hovercap">Im Beispiel: Note <b>B</b> (= B♭ im englischen Namen), Register <b>2</b>.</span></span></span></td>
+    <td><span class="typ">Auswahl ×2</span></td>
+    <td>Note (Buchstabe + Vorzeichen, Namenssystem umschaltbar — Deutsch: <b>H</b> = B-natürlich, <b>B</b> = B♭) + Register/Oktave 2–6.
+        Im Beispiel: <b>B♭ / Register 2</b>. Intern getrennt in Buchstaben-, Vorzeichen- und Registerfeld.</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Anforderungen an die Antwort"</td></tr>
+  <tr>
+    <td><span class="hovertarget">Vorzeichen einbeziehen <code>musictheory_includealterations</code>
+      <span class="hoverpanel"><img src="../hover/note-write-antwort.png" alt="Editierformular-Abschnitt Anforderungen an die Antwort: Vorzeichen einbeziehen an, Lage einbeziehen an">
+        <span class="hovercap">Abschnitt „Anforderungen an die Antwort" (Beispielfrage): „Vorzeichen einbeziehen" ✓.</span></span></span></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Ob Vorzeichen Teil der Aufgabe/Antwort sind. An ✓ (im Beispiel) → das ♭ muss gesetzt werden. Aus → Vorzeichenfeld deaktiviert.</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Register beachten <code>musictheory_considerregister</code>
+      <span class="hoverpanel"><img src="../hover/note-write-antwort.png" alt="Editierformular-Abschnitt Anforderungen an die Antwort: Lage einbeziehen an">
+        <span class="hovercap">Das Häkchen „Lage einbeziehen" = Register beachten (Beispielfrage: an ✓).</span></span></span></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Ob die Oktavlage zählt. An ✓ (im Beispiel) → B♭ muss auf Register 2 notiert werden. Aus → Registerfeld deaktiviert.</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Klavier-Eingabe <code>musictheory_keyboardinput</code>
+      <span class="hoverpanel"><img src="../hover/note-write-klaviatur.png" alt="Teilnehmer-Ansicht mit Klaviatur: Klavier-Tab aktiv, Taste H2 (=B♭2) blau markiert">
+        <span class="hovercap">Teilnehmer-Ansicht bei Klavier-Eingabe: Umschalter „Notensystem / Klavier",
+        Markierung der Taste <b>H2</b> (= B♭2, deutsche Note B) blau. Oben im Formular: Dropdown
+        „Wahl der Lernenden (Notensystem oder Klavier)".</span></span></span></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Nur Notensystem (Standard) · Wahl der Lernenden (Notensystem oder Klavier) · Nur Klavier</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Benotung"</td></tr>
+  <tr>
+    <td><span class="hovertarget">Benotungsstrategie <code>musictheory_gradingstrategy</code>
+      <span class="hoverpanel"><img src="../hover/note-write-benotung.png" alt="Editierformular-Abschnitt Benotung: Volle Punkte nur, wenn die Antwort vollständig richtig ist">
+        <span class="hovercap">Abschnitt „Benotung": Bei <code>note-write</code> fest „Volle Punkte nur, wenn die Antwort vollständig richtig ist."</span></span></span></td>
+    <td><span class="typ">statisch</span></td>
+    <td>Bei <code>note-write</code> nur eine Strategie möglich: <b>Alles oder nichts</b> — „Volle Punkte nur, wenn die Antwort vollständig richtig ist." (Kein Dropdown.)</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Beispiel generierte Frage"</td></tr>
+  <tr>
+    <td><span class="hovertarget">Vorschau <code>musictheory_preview</code>
+      <span class="hoverpanel"><img src="../hover/note-write-beispiel.png" alt="Editierformular-Abschnitt Beispiel generierte Frage mit Button Beispiel generieren">
+        <span class="hovercap">Abschnitt „Beispiel generierte Frage": Button „Beispiel generieren" — Vorschau wird nicht gespeichert.</span></span></span></td>
+    <td><span class="typ">Button</span></td>
+    <td>„Beispiel generieren" — zeigt Material + erwartete Antwort zur Kontrolle, wird <b>nicht gespeichert</b>. Genau daraus stammt das Vorschaubild oben.</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Erweiterte Optionen" (zugeklappt)</td></tr>
+  <tr>
+    <td><span class="hovertarget">Referenznote <code>musictheory_reference</code>
+      <span class="hoverpanel"><img src="../hover/note-write-erweitert.png" alt="Editierformular-Abschnitt Erweiterte Optionen: Referenznote, Wiederholungslimit, Tempo 80, Instrument Klavier">
+        <span class="hovercap">Abschnitt „Erweiterte Optionen" (Beispielfrage): Referenznote, Wiederholungslimit 0, Tempo <b>80</b>, Instrument Klavier.</span></span></span></td>
+    <td><span class="typ">Text</span></td>
+    <td>Ton vor der Aufgabe (z. B. Stimmpitch), z. B. <code>C4</code>. Im Beispiel: C4.</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Wiederholungslimit <code>musictheory_replaylimit</code>
+      <span class="hoverpanel"><img src="../hover/note-write-erweitert.png" alt="Erweiterte Optionen: Wiederholungslimit 0">
+        <span class="hovercap">„Wiederholungslimit" im Abschnitt „Erweiterte Optionen" (im Beispiel: 0 = unbegrenzt).</span></span></span></td>
+    <td><span class="typ">Zahl</span></td>
+    <td>Wie oft der Schuler die Aufgabe abspielen darf; 0 = unbegrenzt.</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Tempo (BPM) <code>musictheory_tempo</code>
+      <span class="hoverpanel"><img src="../hover/note-write-erweitert.png" alt="Erweiterte Optionen: Tempo 80 BPM">
+        <span class="hovercap">„Tempo (BPM)" im Abschnitt „Erweiterte Optionen" (im Beispiel: 80).</span></span></span></td>
+    <td><span class="typ">Zahl</span></td>
+    <td>Standard 90; im Beispiel <b>80</b>.</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Instrument <code>musictheory_instrument</code>
+      <span class="hoverpanel"><img src="../hover/note-write-erweitert.png" alt="Erweiterte Optionen: Instrument Klavier">
+        <span class="hovercap">„Instrument" im Abschnitt „Erweiterte Optionen" (im Beispiel: Klavier).</span></span></span></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Klavier (Standard), E-Piano, Orgel, Cello, Violine, Streicher, Klarinette, Trompete, Xylofon u. a. (~26).</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Meine Antwort abspielen <code>musictheory_playanswer</code>
+      <span class="hoverpanel"><img src="../hover/note-write-erweitert.png" alt="Erweiterte Optionen: Lernenden das Abspielen der eigenen Antwort erlauben (angehakt)">
+        <span class="hovercap">Häkchen „Lernenden das Abspielen der eigenen Antwort erlauben" (im Beispiel: an ✓).</span></span></span></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>„Lernenden das Abspielen der eigenen Antwort erlauben" — an ✓ (im Beispiel).</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Instrumentenwahl <code>musictheory_studentinstrument</code>
+      <span class="hoverpanel"><img src="../hover/note-write-erweitert.png" alt="Erweiterte Optionen: Lernenden die Instrumentwahl erlauben (abgewählt)">
+        <span class="hovercap">Häkchen „Lernenden die Instrumentwahl erlauben" (Standard: aus).</span></span></span></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>„Lernenden die Instrumentwahl erlauben" — aus (Standard).</td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="02-note-write-random.html">Weiter: Typ 2 — note-write-random →</a>
+</div>
+
+</main>
+</body>
+</html>

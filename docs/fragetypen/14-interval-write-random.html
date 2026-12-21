@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 14: interval-write-random — Intervall zufällig notieren</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 14 · Gruppe „Intervalle“ · <code>interval-write-random</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">14.</span> <code>interval-write-random</code> — Intervall zufällig notieren</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Intervalle</b></span>
+  <span class="chip">Zufallsversion: <b>ja</b></span>
+  <span class="chip">Editier-Formular: <b>add_interval_write_random_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Wie 13, Intervall pro Versuch.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> Richtung/Qualitäten/Größen als Mehrfachauswahl; Filter; 1 pro Versuch.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> Pro Versuch z. B. „Notiere eine reine Quarte unter …" (Treble/Alto, Richtungen über/unter, Qualitäten P/m, Größen 4/6).</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Schuler notiert die berechnete Zielnote über/unter der Givennote.</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Schlüssel/Richtung/Qualitäten/Größen als Mehrfachauswahl; Beispiele (<code>clef=treble direction=below quality=P size=4 note=…</code>); Vereinfachungen.</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Anforderungen an die Antwort</b> · <b>Anzeige für Lernende</b> · <b>Zufallsoptionen</b> · <b>Eigene Beispiele</b> · <b>Beispiel generierte Frage</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td><code>musictheory_clef_random[0…3]</code></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>5 Einträge — je ein Häkchen/Wert pro Option.</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_direction_random[0…1]</code></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>3 Einträge — je ein Häkchen/Wert pro Option.</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_quality_random[0…4]</code></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>6 Einträge — je ein Häkchen/Wert pro Option.</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_size_random[0…11]</code></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>13 Einträge — je ein Häkchen/Wert pro Option.</td>
+  </tr>
+  <tr>
+    <td>Klavier-Eingabe <code>musictheory_keyboardinput</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Intervall-Wiedergabe <code>musictheory_intervalplayback</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>melodic</code></td>
+  </tr>
+  <tr>
+    <td>Doppelkreuze und Doppel-bs vermeiden <code>musictheory_avoiddoubleaccidentals</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Enharmonisch verwechselbare Tonarten vermeiden <code>musictheory_avoidconfusingkeys</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Eigene Beispiele (eins pro Zeile) <code>musictheory_randomexamples</code></td>
+    <td><span class="typ">Textarea</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_preview</code></td>
+    <td><span class="typ">statisch</span></td>
+    <td>Button „Beispiel generieren“ — zeigt Material + erwartete Antwort zur Kontrolle, wird <b>nicht gespeichert</b>.</td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="13-interval-write.html">← Zurück: Typ 13</a>
+  <a href="15-interval-identify.html">Weiter: Typ 15 →</a></div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 27: harmonicfunction-write — Funktion aufschreiben</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 27 · Gruppe „Harmonische Funktionen“ · <code>harmonicfunction-write</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">27.</span> <code>harmonicfunction-write</code> — Funktion aufschreiben</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Harmonische Funktionen</b></span>
+  <span class="chip">Zufallsversion: <b>nein</b></span>
+  <span class="chip">Editier-Formular: <b>add_harmonicfunction_write_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Gegebene harmonische Funktion in gegebener Tonart aufschreiben.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> Funktionstyp-Dropdowns; Tonart; Vorzeichen als Hilfe.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> „Schreibe die Töne von ii6 in D-Dur auf dem Bassschlüssel." — D-Dur, Funktion <b>ii6</b> (erste Umkehrung), Vorzeichenanzeige an.</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> ii = E–G–B; <b>ii6 = Umkehrung → G im Bass</b>: Schuler notiert <b>G–B–E</b> (G in der Bass-Lage).</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Schlüssel; <b>Tonart-Dropdown</b> (inkl. leerem Vorzeichen); <b>Funktions-Gruppe</b> aus drei Dropdowns: <i>primär</i> (u. a. Gr/Fr/It = verminderte Sexten), <i>Umkehrungserweiterung</i> (Lage), <i>sekundär</i> (keine / /ii / /iii / /III / /IV / /iv / /V / …); „Vorzeichenanzeige"; Tastatur-Option.</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Anforderungen an die Antwort</b> · <b>Anzeige für Lernende</b> · <b>Beispiel generierte Frage</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>Notenschlüssel <code>musictheory_clef</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Tonart <code>musictheory_keymode</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_hfprimary</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_hfinvext</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_hfsecondary</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Klavier-Eingabe <code>musictheory_keyboardinput</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Vorzeichen im Notensystem anzeigen <code>musictheory_displaykeysignature</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_preview</code></td>
+    <td><span class="typ">statisch</span></td>
+    <td>Button „Beispiel generieren“ — zeigt Material + erwartete Antwort zur Kontrolle, wird <b>nicht gespeichert</b>.</td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="26-chord-aural-identify.html">← Zurück: Typ 26</a>
+  <a href="28-harmonicfunction-write-random.html">Weiter: Typ 28 →</a></div>
+
+</main>
+</body>
+</html>

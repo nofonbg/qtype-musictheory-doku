@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 6: note-aural-identify — Note nach Gehör bestimmen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 6 · Gruppe „Noten &amp; Keyboard“ · <code>note-aural-identify</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">6.</span> <code>note-aural-identify</code> — Note nach Gehör bestimmen</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Noten &amp; Keyboard</b></span>
+  <span class="chip">Zufallsversion: <b>nein</b></span>
+  <span class="chip">Editier-Formular: <b>add_note_aural_identify_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Gehörte Note als Buchstabe/Vorzeichen/Register identifizieren.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> Instrument; Tempo; Wiedergabelimit; Instrumentenwahl durch Schüler; „Play my answer" aus.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> <b>D♯4</b> auf dem <b>E-Piano</b>, 110 BPM, <b>2 Wiedergaben</b> möglich, Disk-Schlüssel.</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Schuler wählt <b>D</b> + <b>♯</b> + <b>Oktave 4</b>.</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Wie <code>note-identify</code> <b>plus</b> Audio-Block.</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Anforderungen an die Antwort</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>Notenschlüssel <code>musictheory_clef</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_givennotenote</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>Cn</code></td>
+  </tr>
+  <tr>
+    <td><code>musictheory_givennoteregister</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>2</code></td>
+  </tr>
+  <tr>
+    <td>Vorzeichen einbeziehen <code>musictheory_includealterations</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Lage einbeziehen <code>musictheory_considerregister</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="05-note-aural-write.html">← Zurück: Typ 5</a>
+  <a href="07-keyboard-input.html">Weiter: Typ 7 →</a></div>
+
+</main>
+</body>
+</html>

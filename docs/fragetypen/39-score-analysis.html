@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 39: score-analysis — Partitur analysieren</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 39 · Gruppe „Score-Analyse &amp; Matching“ · <code>score-analysis</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">39.</span> <code>score-analysis</code> — Partitur analysieren</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Score-Analyse &amp; Matching</b></span>
+  <span class="chip">Zufallsversion: <b>nein</b></span>
+  <span class="chip">Editier-Formular: <b>add_score_analysis_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts · Teilpunkte je Markierung</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Angezeigte Partitur analysieren: <b>markierte Noten</b> benennen (Dropdowns: Tonname, Notenwert).</p>
+<p style="margin-top:.5em"><b>Optionen:</b> Anzahl/Art der Task-Gruppen; Shuffle; Score-Wiedergabe.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> Score in <b>G-Dur, 3/4</b> (<code>G A B | c d e |</code> = G4 A4 B4 | C5 D5 E5); markiert: <b>G</b> und <b>c</b> (Dropdown „Tonname"), <b>B</b> (Dropdown „Notenwert"); Shuffle aus.</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Für G → <b>„G"</b>, für c → <b>„C"</b>, für B → <b>„Viertel"</b> (ABC-Standard <code>L:1/4</code>). Teilpunkte pro Markierung (<code>scoreanalysis_creditbymark</code>).</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p><b>ABC-Score-Textarea (Pflicht)</b>, z. B. <code>3/4, G-Dur: G A B | c d e |</code>; dann <b>JS-Task-Builder</b>: im gerenderten Score Klick auf eine Note → Dropdown-Typ zuweisen (<b>Tonname</b> oder <b>Notenwert</b>); “Embedded Audio" (Score selbst abspielen) + Instrument/Tempo; Shuffle an/aus.</p>
+
+
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td>ABC-Partitur <code>musictheory_scoreabc</code></td>
+    <td><span class="typ">Textarea</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Im Fragetext eingebettetes Audio verwenden <code>musictheory_useembeddedaudio</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="38-polyphony-write-random.html">← Zurück: Typ 38</a>
+  <a href="40-score-match.html">Weiter: Typ 40 →</a></div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 24: chordquality-identify-random — Akkord zufällig bestimmen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 24 · Gruppe „Akkorde“ · <code>chordquality-identify-random</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">24.</span> <code>chordquality-identify-random</code> — Akkord zufällig bestimmen</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Akkorde</b></span>
+  <span class="chip">Zufallsversion: <b>ja</b></span>
+  <span class="chip">Editier-Formular: <b>add_chordquality_write_identify_random_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer</h2>
+
+<div class="card">
+<p><b>Aufgabe:</b> Wie 23, Akkord pro Versuch.</p>
+<p style="margin-top:.5em"><b>Optionen:</b> wie 23 + Filter; 1 pro Versuch.</p>
+<p style="margin-top:.5em"><b>Beispiel</b>:</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Frage:</i> Pro Versuch z. B. <b>A-Moll</b> (Treble/Bass; Qualitäten moll/vermindert).</p>
+<p style="margin:.35em 0 .35em 1.2em">– <i>Antwort:</i> Grundton + Qualität.</p>
+
+</div>
+
+<div class="hinweis">📷 Das gerenderte Vorschaubild (Aufgabe + Lösung, deutsche Oberfläche) und die
+Hover-Bilder zu den Formularabschnitten folgen in einem zweiten Schritt — die Text- und
+Options-Referenz steht schon.</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Wie 22, aber Identifikation.</p>
+
+<p class="hinweis">Formularabschnitte in dieser Reihenfolge: <b>Musikalisches Material</b> · <b>Zufallsoptionen</b> · <b>Eigene Beispiele</b> · <b>Beispiel generierte Frage</b>.</p>
+
+<table class="optionen">
+  <tr><th style="width:260px">Feld</th><th style="width:110px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr>
+    <td><code>musictheory_clef_random[0…3]</code></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>5 Einträge — je ein Häkchen/Wert pro Option.</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_chordquality_random[0…3]</code></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>5 Einträge — je ein Häkchen/Wert pro Option.</td>
+  </tr>
+  <tr>
+    <td>Doppelkreuze und Doppel-bs vermeiden <code>musictheory_avoiddoubleaccidentals</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Enharmonisch verwechselbare Tonarten vermeiden <code>musictheory_avoidconfusingkeys</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Eigene Beispiele (eins pro Zeile) <code>musictheory_randomexamples</code></td>
+    <td><span class="typ">Textarea</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><code>musictheory_preview</code></td>
+    <td><span class="typ">statisch</span></td>
+    <td>Button „Beispiel generieren“ — zeigt Material + erwartete Antwort zur Kontrolle, wird <b>nicht gespeichert</b>.</td>
+  </tr>
+  <tr>
+    <td>Referenznote <code>musictheory_reference</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Wiederholungslimit <code>musictheory_replaylimit</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+  <tr>
+    <td>Tempo (BPM) <code>musictheory_tempo</code></td>
+    <td><span class="typ">Textfeld</span></td>
+    <td>Standard: <code>90</code></td>
+  </tr>
+  <tr>
+    <td>Instrument <code>musictheory_instrument</code></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Standard: <code>piano</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden das Abspielen der eigenen Antwort erlauben <code>musictheory_playanswer</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>1</code></td>
+  </tr>
+  <tr>
+    <td>Lernenden die Instrumentwahl erlauben <code>musictheory_studentinstrument</code></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard: <code>0</code></td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="index.html">← Übersicht</a>
+  <a href="23-chordquality-identify.html">← Zurück: Typ 23</a>
+  <a href="25-chord-aural-write.html">Weiter: Typ 25 →</a></div>
+
+</main>
+</body>
+</html>

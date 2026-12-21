@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typ 2: note-write-random — Note zufällig aufschreiben</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html">🎼 Musiktheorie-Fragetypen</a>
+  <span class="crumb">Typ 2 · Gruppe „Noten &amp; Keyboard" · <code>note-write-random</code></span>
+</div>
+
+<main>
+
+<h1><span style="color:var(--muted)">2.</span> <code>note-write-random</code> — Note zufällig aufschreiben</h1>
+
+<div class="chips">
+  <span class="chip">Gruppe: <b>Noten &amp; Keyboard</b></span>
+  <span class="chip">Zufallsversion: <b>ja</b></span>
+  <span class="chip">Editier-Formular: <b>add_note_write_random_options</b></span>
+  <span class="chip">Benotung: <b>Alles oder nichts</b></span>
+</div>
+
+<h2><span class="nummer">1</span>So sieht es der Teilnehmer — am konkreten Beispiel</h2>
+
+<div class="card">
+  <p><b>Aufgabe:</b> Wie bei Typ 1 (Note auf dem Notensystem notieren) — aber die Note wird
+  <b>pro Versuch neu gezogen</b>: entweder aus den <b>eigenen Beispielen</b> (eine Zeile pro Versuch
+  zufällig, für den ganzen Versuch fest gehalten) oder — wenn keine eigenen Beispiele existieren —
+  aus der Zufallsgenerierung (einschränkbar über die Vereinfachungs-Optionen). Der Schuler bekommt
+  die Aufgabe als Klartext, z. B. „Geben Sie die folgende Note ein: Des".</p>
+</div>
+
+<div class="vorschau">
+  <img src="../vorschau-note-write-random-de.png" alt="Teilnehmer-Ansicht note-write-random (deutsch): Aufgabe „Geben Sie die folgende Note ein: Des" mit eingeblickter Lösung Des im C-/Altschlüssel">
+  <div class="caption">
+    Teilnehmer-Ansicht nach Antwortabgabe (Vorschau mit eingeblendeter Musterlösung, deutschsprachiges Moodle):
+    Der Zufalls-Versuch hat im Vorschau-Durchlauf das Beispiel <code>clef=alto note=Db4</code> gezogen →
+    Aufgabe „<b>Geben Sie die folgende Note ein: Des</b>" (Register beachten ist <b>aus</b>, deshalb
+    ohne Oktave). Lösung: <b>D♭4</b> blau eingeblickt im C-/Altschlüssel.
+    Im anderen möglichen Versuch erscheint stattdessen „G3 im Bassschlüssel" (4. Space).
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Das Beispiel im Detail</h3>
+  <table class="optionen">
+    <tr><th style="width:180px">Frage</th><td>Pro Versuch eine zufällige Note, z. B. „Notiere G3 im Bassschlüssel" oder — wie in der Vorschau — „Geben Sie die folgende Note ein: Des"</td></tr>
+    <tr><th>Material</th><td>Schlüssel-Mehrfachauswahl <b>Bass + Alto</b>; eigene Beispiele: <code>clef=bass note=G3</code> und <code>clef=alto note=Db4</code></td></tr>
+    <tr><th>Einschränkungen</th><td>Vorzeichen einbeziehen ✓ · Register beachten <b>aus</b> · Doppelkreuze/Doppel-bs erlaubt (Filter aus) · „enharmonisch verwechselbare Tonarten vermeiden" an</td></tr>
+    <tr><th>Erwartete Antwort</th><td>
+        • <code>clef=bass note=G3</code>: Klick auf den <b>4. Space</b> des Bassschlüssels (zwischen Linie F3 und Linie A3), kein Vorzeichen.<br>
+        • <code>clef=alto note=Db4</code>: D♭ im C-Schlüssel (siehe Vorschaubild).<br>
+        Da das Register nicht zählt, genügen <b>Buchstabe + Vorzeichen</b>. Bewertet wird Alles oder nichts.</td></tr>
+    <tr><th>Ziehungsverhalten</th><td>Bei eigenen Beispielen: pro Versuch wird <b>eine Zeile</b> zufällig gewählt und für den gesamten Versuch beibehalten.</td></tr>
+  </table>
+</div>
+
+<h2><span class="nummer">2</span>Optionen beim Bearbeiten / Erstellen</h2>
+
+<p>Das Editierformular für <code>note-write-random</code> — gegenüber Typ 1 kommt ein
+<b>Schlüssel-Mehrfachauswahl</b>-Block statt einer einzelnen Note, dazu die Abschnitte
+<b>Zufallsoptionen</b> und <b>Eigene Beispiele</b>:</p>
+
+<div class="hinweis hovertip">💡 <b>Mauszeiger über einen Feldnamen</b> (gestrichelt unterstrichen)
+bewegen, um einen Screenshot des entsprechenden Abschnitts im deutschen Moodle-Editierformular zu sehen.</div>
+
+<table class="optionen">
+  <tr><th style="width:220px">Feld</th><th style="width:120px">Typ</th><th>Werte / Verhalten</th></tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Musikalisches Material"</td></tr>
+  <tr>
+    <td><span class="hovertarget">Einzuschließende Notenschlüssel <code>musictheory_clef_random[]</code>
+      <span class="hoverpanel"><img src="../hover/note-write-random-material.png" alt="Editierformular-Abschnitt Musikalisches Material: Schlüssel-Checkboxen, Bass- und Altschlüssel ausgewählt">
+        <span class="hovercap">Abschnitt „Musikalisches Material" (Beispielfrage): Bassschlüssel ✓ + Altschlüssel ✓, Zähler „2 ausgewählt".</span></span></span></td>
+    <td><span class="typ">Checkboxen</span></td>
+    <td>Mehrfachauswahl Violinschlüssel · <b>Bassschlüssel</b> ✓ · Altschlüssel ✓ · Tenorschlüssel · Großes System,
+        mit „Alle auswählen / Alle abwählen"-Buttons und Zähler „{n} ausgewählt".
+        Pro Versuch wird ein Schlüssel daraus gezogen. Im Beispiel: Bass + Alto.</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Anforderungen an die Antwort"</td></tr>
+  <tr>
+    <td><span class="hovertarget">Vorzeichen einbeziehen <code>musictheory_includealterations</code>
+      <span class="hoverpanel"><img src="../hover/note-write-random-antwort.png" alt="Anforderungen an die Antwort: Vorzeichen einbeziehen an, Lage einbeziehen aus">
+        <span class="hovercap">Abschnitt „Anforderungen an die Antwort" (Beispielfrage): „Vorzeichen einbeziehen" ✓, „Lage einbeziehen" aus.</span></span></span></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>An ✓ (Standard und im Beispiel).</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Register beachten <code>musictheory_considerregister</code>
+      <span class="hoverpanel"><img src="../hover/note-write-random-antwort.png" alt="Anforderungen an die Antwort: Lage einbeziehen abgewählt">
+        <span class="hovercap">Das Häkchen „Lage einbeziehen" = Register beachten (im Beispielfrage-Formular: aus).</span></span></span></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard an — im Beispiel <b>aus</b> (deshalb zeigt die Aufgabe nur „Des" ohne Oktave).</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Klavier-Eingabe <code>musictheory_keyboardinput</code>
+      <span class="hoverpanel"><img src="../hover/note-write-klaviatur.png" alt="Teilnehmer-Ansicht mit Klaviatur: Umschalter Notensystem/Klavier, Taste H2 blau markiert">
+        <span class="hovercap">So sieht die Klavier-Eingabe beim Teilnehmer aus: Umschalter „Notensystem / Klavier"
+        mit markierter Taste. Im Beispielfrage-Formular steht das Dropdown auf „Nur Notensystem".</span></span></span></td>
+    <td><span class="typ">Auswahl</span></td>
+    <td>Wie bei Typ 1: Nur Notensystem (Standard) · Wahl der Lernenden · Nur Klavier.</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Zufallsoptionen" (zugeklappt)</td></tr>
+  <tr>
+    <td><span class="hovertarget">Doppelkreuze und Doppel-bs vermeiden <code>musictheory_avoiddoubleaccidentals</code>
+      <span class="hoverpanel"><img src="../hover/note-write-random-zufall.png" alt="Abschnitt Zufallsoptionen: Doppelkreuze und Doppel-bs vermeiden abgewählt, enharmonisch verwechselbare Tonarten vermeiden angewählt">
+        <span class="hovercap">Abschnitt „Zufallsoptionen" (Beispielfrage): Doppel-Vorzeichen erlaubt (aus), „enharmonisch verwechselbare Tonarten vermeiden" ✓.</span></span></span></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard an — im Beispiel <b>aus</b> (Doppel-Vorzeichen erlaubt).</td>
+  </tr>
+  <tr>
+    <td><span class="hovertarget">Enharmonisch verwechselbare Tonarten vermeiden <code>musictheory_avoidconfusingkeys</code>
+      <span class="hoverpanel"><img src="../hover/note-write-random-zufall.png" alt="Abschnitt Zufallsoptionen: enharmonisch verwechselbare Tonarten vermeiden angewählt">
+        <span class="hovercap">Zweites Häkchen im Abschnitt „Zufallsoptionen" (Beispielfrage: an ✓).</span></span></span></td>
+    <td><span class="typ">Häkchen</span></td>
+    <td>Standard an ✓ — im Beispiel an ✓. Betrifft u. a. die Zufallsgenerierung (keine C-es-Dur, as-Moll u. ä.).</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Eigene Beispiele" (offen)</td></tr>
+  <tr>
+    <td><span class="hovertarget">Eigene Beispiele <code>musictheory_randomexamples</code>
+      <span class="hoverpanel"><img src="../hover/note-write-random-beispiele.png" alt="Abschnitt Eigene Beispiele: Textarea mit clef=bass note=G3 und clef=alto note=Db4, Button Beispiel einfügen">
+        <span class="hovercap">Abschnitt „Eigene Beispiele" (Beispielfrage): eine Spezifikation pro Zeile,
+        Button „Beispiel einfügen".</span></span></span></td>
+    <td><span class="typ">Textarea</span></td>
+    <td><b>Eine Notenspezifikation pro Zeile</b>, Format <code>key=value</code>:
+        <code>clef=bass note=G3</code>, <code>clef=alto note=Db4</code> (Schlüssel: treble/bass/alto/tenor/grandstaff).
+        Leere und <code>#</code>-Zeilen werden ignoriert; ungültige Zeilen werden beim Speichern abgelehnt.
+        Button „Beispiel einfügen". Solange mindestens eine gültige Zeile existiert, wird <b>nicht</b>
+        zufallsgeneriert.</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Beispiel generierte Frage"</td></tr>
+  <tr>
+    <td><span class="hovertarget">Vorschau <code>musictheory_preview</code>
+      <span class="hoverpanel"><img src="../hover/note-write-beispiel.png" alt="Abschnitt Beispiel generierte Frage mit Button Beispiel generieren">
+        <span class="hovercap">Abschnitt „Beispiel generierte Frage": Button „Beispiel generieren" — zieht bei eigenen
+        Beispielen eine zufällige Zeile. Nicht gespeichert.</span></span></span></td>
+    <td><span class="typ">Button</span></td>
+    <td>„Beispiel generieren" — zieht einen Versuch (bei eigenen Beispielen: eine zufällige Zeile)
+        und zeigt Frage + erwartete Antwort. Nicht gespeichert. Genau dieser Versuch ist das Vorschaubild oben.</td>
+  </tr>
+  <tr class="sectionhead"><td colspan="3">Abschnitt „Erweiterte Optionen" (zugeklappt)</td></tr>
+  <tr>
+    <td><span class="hovertarget">Audio-Block<span class="hoverpanel"><img src="../hover/note-write-random-erweitert.png" alt="Abschnitt Erweiterte Optionen: Referenznote, Wiederholungslimit, Tempo 90, Instrument Klavier">
+        <span class="hovercap">Abschnitt „Erweiterte Optionen" (Standardwerte der Beispielfrage): Tempo 90, Instrument Klavier u. a.</span></span></span></td>
+    <td><span class="typ"> diverse</span></td>
+    <td>Wie bei Typ 1: Referenznote, Wiederholungslimit, Tempo (BPM, Standard 90), Instrument
+        (~26 Auswahl), „Meine Antwort abspielen" ✓, „Instrumentenwahl erlauben".</td>
+  </tr>
+</table>
+
+<div class="footer-nav">
+  <a href="01-note-write.html">← Zurück: Typ 1 — note-write</a>
+  <a href="index.html">Übersicht →</a>
+</div>
+
+</main>
+</body>
+</html>
