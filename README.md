@@ -1,36 +1,45 @@
 # qtype-musictheory-doku (deutsch)
 
-Deutsche Dokumentation der 40 Fragetypen des Moodle-Frageplugins
+Deutsche HTML-Dokumentation der 40 Fragetypen des Moodle-Frageplugins
 [qtype_musictheory](https://github.com/mattgig/moodle-questiontype_musictheory)
 (Stand: Plugin 2.9.16 / version 2026121216).
 
-## Inhalt
+**Die Doku ist vollständig:** Alle 40 Subtypen sind dokumentiert — die Seiten
+sind systemneutral gehalten und können direkt verwendet werden.
 
-- `musiktheorie.md` — Hauptdokumentation, alle 40 Subtypen (Datenmodell,
-  Anlage, Optionen)
-- `musiktheorie 2.md` — Options- und Möglichkeitsdoku; Abschnitt 2 beschreibt
-  jeden der 40 Fragetypen im Einzelnen (Aufgabe, Eingabe, Optionen, Beispiel)
-- `optionen-matrix.md` / `.json` — Matrix: welche Option bei welchem Subtyp
-  wirksam ist (1:1 aus `edit_musictheory_form.php` + `subtype_registry.php`)
-- `docs/` — interaktive HTML-Doku (Moodle-Bauweise):
-  - `docs/index.html` — Übersicht aller 40 Fragetypen
-  - `docs/style.css` — gemeinsame Styles
-  - `docs/fragetypen/` — eine Seite pro Fragetyp (Aufgabe/Beispiel,
-    Options-Tabelle, deutsche Vorschau-Bilder, Hover-Bilder zu den
-    Editierformular-Abschnitten)
-  - `docs/vorschau/` — gerenderte Vorschau-Bilder (Aufgabe + Lösung,
-    englisch + deutsch)
-  - `docs/hover/` — Abschnitt-Ausschnitte der Editierformulare
-    (`note-write-*`, `mt-*`)
+## Aufbau
 
-## Status / offene Punkte
+- `docs/index.html` — Übersicht aller 40 Fragetypen; hier auch der Link zur
+  Fragensicherung (Import-Paket)
+- `docs/style.css` — gemeinsame Styles
+- `docs/fragetypen/` — eine Seite pro Fragetyp, feste Reihenfolge:
+  zuerst die Teilnehmer-Ansicht (gerendertes Vorschaubild Aufgabe + Lösung,
+  deutsch), danach die Optionen des Editierformulars; dazu Hover-Bilder zu den
+  einzelnen Formular-Abschnitten und ein Block „Ähnliche Typen"
+- `docs/vorschau/` — gerenderte Vorschaubilder (Aufgabe + Lösung)
+- `docs/hover/` — Abschnitt-Ausschnitte der Editierformulare (`mt-*`,
+  `note-write-*`)
+- `docs/sicherung/` — alle 40 Beispielfragen als Moodle-XML-Export. Importierbar
+  in jeden Kurs mit installiertem `qtype_musictheory`-Plugin
+  (Fragensammlung › Importieren) — so sind die dokumentierten Fragen parallel
+  **live in der eigenen Moodle-Instanz** sichtbar und testbar
 
-- Alle 40 HTML-Seiten stehen; deutsche und englische Vorschaubilder sowie
-  Hover-Bilder zu den Editierformular-Abschnitten sind für alle Typen
-  erfasst
-- Review erbeten: Struktur, Inhalt und Reihenfolge der Dokumentation —
-  ob so weitergebaut oder angepasst werden soll
+## Ansehen
 
-Die HTML-Doku lässt sich lokal ansehen:
-`python3 -m http.server` im Repository-Wurzelverzeichnis, dann
-`http://localhost:8000/docs/index.html` öffnen.
+Die Doku ist eine reine statische Seite; genügt ein beliebiger HTTP-Server,
+z. B.:
+
+```bash
+cd docs
+python3 -m http.server
+```
+
+Dann `http://localhost:8000/index.html` öffnen.
+
+## Status
+
+- Alle 40 HTML-Seiten vollständig: Teilnehmer-Ansicht, Options-Tabellen,
+  Vorschau- und Hover-Bilder (deutsch), „Ähnliche Typen"-Querverweise
+- Fragensicherung (40 Beispielfragen als Moodle-XML) liegt bei und ist auf der
+  Hauptseite verlinkt (Download-erzwingend)
+- Keine offenen Punkte
