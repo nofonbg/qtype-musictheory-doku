@@ -1,8 +1,13 @@
 # qtype-musictheory-doku (deutsch)
 
+[![Doku live auf GitHub Pages](https://img.shields.io/badge/Doku-live%20auf%20GitHub%20Pages-blue)](https://nofonbg.github.io/qtype-musictheory-doku/)
+[![Sprache: Deutsch](https://img.shields.io/badge/Sprache-Deutsch-lightgrey)]()
+[![Moodle qtype](https://img.shields.io/badge/Moodle-qtype__musictheory%202.9.16-orange)](https://github.com/mattgig/moodle-questiontype_musictheory)
+
 Deutsche HTML-Dokumentation der 40 Fragetypen des Moodle-Frageplugins
 [qtype_musictheory](https://github.com/mattgig/moodle-questiontype_musictheory)
 (Stand: Plugin 2.9.16 / version 2026121216).
+**[▶ Doku direkt ansehen: https://nofonbg.github.io/qtype-musictheory-doku/](https://nofonbg.github.io/qtype-musictheory-doku/)**
 
 **Die Doku ist vollständig:** Alle 40 Subtypen sind dokumentiert — die Seiten
 sind systemneutral gehalten und können direkt verwendet werden.
