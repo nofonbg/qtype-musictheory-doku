@@ -48,3 +48,7 @@ Dann `http://localhost:8000/index.html` öffnen.
 - Fragensicherung (40 Beispielfragen als Moodle-XML) liegt bei und ist auf der
   Hauptseite verlinkt (Download-erzwingend)
 - Keine offenen Punkte
+
+## Lizenz
+
+MIT — siehe [LICENSE](LICENSE).
